@@ -2455,5 +2455,22 @@
     "repo": "caldeirav/sub15-breaker",
     "summary": "Research reference implementation comparing a calibrated ModernBERT binary classifier with an LLM reviewer as a pre-execution check on agent tool actions in a simulated banking setting. Uses agentgateway, LangGraph on LM Studio and MLflow. The target is 15 ms classifier decision computation, with one forward pass and no generated tokens.",
     "added": "2026-11-15"
+  },
+  {
+    "id": "decisions-judge-mcp",
+    "title": "clouatre-labs/decisions-judge-mcp",
+    "authors": "clouatre-labs",
+    "org": "clouatre-labs",
+    "date": "2026-09-20",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/clouatre-labs/decisions-judge-mcp"
+    },
+    "repo": "clouatre-labs/decisions-judge-mcp",
+    "summary": "MCP server that gives agents typed decisions about JSON application state in one request: yes/no probability (noul), choice among options, and score on ordered levels. Backed by the TypeSafe System One model (Jev) through its SDK, with an optional Cloudflare Workers AI provider. Includes a fallback envelope when the model is unreachable.",
+    "added": "2026-11-16"
   }
 ]
