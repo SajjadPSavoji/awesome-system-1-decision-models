@@ -1,0 +1,26 @@
+{
+  "title": "Awesome System-1 Decision Models",
+  "short": "",
+  "tagline": "Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.",
+  "owner": "SajjadPSavoji",
+  "canon": "awesome-system-1-decision-models",
+  "mirror": "awesome-system-one-models",
+  "intro": "Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation. They act as fast actors, judges or teachers inside long-horizon LLM agents. The term took off with [SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777). This list tracks the papers, code, benchmarks and critiques that follow. It is rebuilt from [`data/entries.json`](data/entries.json).",
+  "scope": "Entries need to be about system-1 decision models or direct groundwork for it.",
+  "updated": "daily",
+  "year": 2026,
+  "author": "Pakdamansavoji, Sajjad",
+  "related": [
+    [
+      "rajasekharponakala/awesome-system1-decision-models",
+      "https://github.com/rajasekharponakala/awesome-system1-decision-models",
+      "3 stars"
+    ],
+    [
+      "pozapas/awesome-system-one-models",
+      "https://github.com/pozapas/awesome-system-one-models",
+      "4 stars"
+    ]
+  ],
+  "survey": null
+}

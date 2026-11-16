@@ -1,0 +1,72 @@
+[
+  {
+    "id": "models-methods",
+    "title": "Models & Methods",
+    "emoji": "🧠",
+    "blurb": "Building and training System One decision models.",
+    "children": [
+      {
+        "id": "distillation-adaptive",
+        "title": "Distillation & Adaptive Computation"
+      },
+      {
+        "id": "hybrid-fast-slow",
+        "title": "Hybrid Fast/Slow Decision Making"
+      }
+    ]
+  },
+  {
+    "id": "agent-roles",
+    "title": "Roles in Agents",
+    "emoji": "🤖",
+    "blurb": "Actor, judge and teacher uses.",
+    "children": [
+      {
+        "id": "actor",
+        "title": "Actor"
+      },
+      {
+        "id": "judge",
+        "title": "Judge / Verifier"
+      },
+      {
+        "id": "teacher",
+        "title": "Teacher for RL"
+      }
+    ]
+  },
+  {
+    "id": "systems",
+    "title": "Inference Systems",
+    "emoji": "⚙️",
+    "blurb": "Engines optimized for categorical decision workloads.",
+    "children": [
+      {
+        "id": "state-forking",
+        "title": "State Forking & Prefix Reuse"
+      }
+    ]
+  },
+  {
+    "id": "benchmarks",
+    "title": "Benchmarks & Evaluation",
+    "emoji": "📊",
+    "blurb": "Capability and reliability evaluation.",
+    "children": [
+      {
+        "id": "capability-spectrum",
+        "title": "Capability Spectrum"
+      },
+      {
+        "id": "reliability",
+        "title": "Calibration & Reliability"
+      }
+    ]
+  },
+  {
+    "id": "foundations",
+    "title": "Foundations and Related Fields",
+    "emoji": "📚",
+    "blurb": "Earlier work the field builds on."
+  }
+]
