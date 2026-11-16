@@ -2277,5 +2277,183 @@
     "repo": "everafterlabs/jes",
     "summary": "Open-source guardrails that check prompts, retrieved content, skills, tool calls and responses for prompt injection, jailbreaks and secret/PII leaks, with every judgment made by a System One decision model (Jev or Laya) and secrets redacted locally before any model sees the text.",
     "added": "2026-11-15"
+  },
+  {
+    "id": "marimba-system-one-speech",
+    "title": "Marimba: A System One Model for Speech",
+    "authors": "Solano Amadori",
+    "org": "charcot.ai",
+    "date": "2026-11-13",
+    "venue": "Preprint",
+    "category": "speech-audio",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.18330",
+      "model": "https://huggingface.co/charcot-ai/marimba"
+    },
+    "summary": "Typed speech decisions (term presence, turn completion, language, speaker change and count) on frozen Qwen3-ASR 0.6B features. Decoder AUROC is 0.80-0.92 on private conversational sets and 0.92-0.97 on public read speech. Speech Commands four-way accuracy is 0.93. The turn-end readout reaches AUROC 0.930 versus Smart Turn v3.2 at 0.982.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "hybridgroup-jeyzma",
+    "title": "hybridgroup/jeyzma",
+    "authors": "hybridgroup",
+    "date": "2026-09-27",
+    "venue": "GitHub",
+    "category": "state-forking",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/hybridgroup/jeyzma"
+    },
+    "repo": "hybridgroup/jeyzma",
+    "summary": "Runs System One models locally in the browser using Go compiled with TinyGo to WebAssembly, on llama.cpp through yzma's exp/decide package. Each typed question returns a probability per option from one forward pass. DecideMany decodes the state once and shares it across all questions. Six GGUF models are listed.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "hev-reranker",
+    "title": "hev/reranker",
+    "authors": "hev",
+    "date": "2026-09-17",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/hev/reranker"
+    },
+    "repo": "hev/reranker",
+    "summary": "Python library that reranks documents with decision models (Jev, Perplexity, Clef, OpenAI) through one call. Supports pair, batch (up to 30 documents, one probability each) and choice request shapes. Benchmark results on BEIR shortlists are linked from a companion repository, hev/rerank-bench.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "opensystemone-spec",
+    "title": "opensystemoneorg/opensystemone",
+    "authors": "opensystemoneorg",
+    "date": "2026-11-07",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/opensystemoneorg/opensystemone"
+    },
+    "repo": "opensystemoneorg/opensystemone",
+    "summary": "Open specification for System One model APIs: a request/response contract (model, state, questions, assets) with decision and extraction question types, dated immutable releases, standard errors and file assets. A superset of TypeSafe's format. Includes a conformance suite that checks a live endpoint.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "tiantian2005cn-structured-decision-workflows",
+    "title": "TianTian2005cn/structured-decision-workflows",
+    "authors": "TianTian2005cn",
+    "date": "2026-11-13",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/TianTian2005cn/structured-decision-workflows"
+    },
+    "repo": "TianTian2005cn/structured-decision-workflows",
+    "summary": "Replication code, frozen protocols and per-item results for a paper evaluating structured decision models in multi-tool agent workflows. Includes a decision pipeline with constraint-aware decoding, pre-registered one-shot tests on two workflow domains, frontier-planner and open-weights baselines, and request caches for offline reproduction.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "semanticpolicy-semantic-policy",
+    "title": "semanticpolicy/semantic-policy",
+    "authors": "semanticpolicy",
+    "date": "2026-09-20",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/semanticpolicy/semantic-policy"
+    },
+    "repo": "semanticpolicy/semantic-policy",
+    "summary": "Alpha .NET library for semantic decisions answered by a decision model. Rules map provider probabilities to Allow, Warn, Abstain, Escalate or Deny with per-provider thresholds and margin gates. An evaluation CLI measures rules on labelled examples with precision, recall and threshold sweeps. Providers include TypeSafe Jev and System One.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "hersh-gupta-agent-safety-judges",
+    "title": "hersh-gupta/agent-safety-judges",
+    "authors": "hersh-gupta",
+    "date": "2026-11-14",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/hersh-gupta/agent-safety-judges"
+    },
+    "repo": "hersh-gupta/agent-safety-judges",
+    "summary": "Tests untuned Clef 27B as a one-pass judge of agent traces with four yes/no questions. AUROC is 0.909 on ControlArena (7,500 traces), 0.882 and 0.916 on two ATBench questions (1,000 traces) and 0.783 on MALT (172 runs). Reports length and bag-of-words baselines, and a tuned adapter that helped on one question of four.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "valen-team-skills",
+    "title": "Valen-Team/skills",
+    "authors": "Valen-Team",
+    "date": "2026-10-29",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Valen-Team/skills"
+    },
+    "repo": "Valen-Team/skills",
+    "summary": "Claude Code and Codex skill for building with Valen, a multimodal System One decision model. Coding agents built integrations from a one-page brief; first versions with the skill average 93.0 on Valen-Decision-1.5 4B and 2B against 94-96 on GPT, Gemini and Claude Sonnet. Without the skill, one of 6 versions scored 0 on Valen.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "sivamatic-keel",
+    "title": "sivamatic/Keel",
+    "authors": "sivamatic",
+    "date": "2026-09-25",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "model",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/sivamatic/Keel",
+      "model": "https://huggingface.co/neerumsr/keel-pro"
+    },
+    "repo": "sivamatic/Keel",
+    "summary": "Open-weight System One decision models speaking the TypeSafe wire format. Keel-Pro, a Qwen3.5-27B LoRA, scores 62.73 on the Decision Index 0.3 public suite (139,677 requests) versus 60.70 for Jev 1.14, with 245 ms median latency on one RTX 5090. Small CPU ONNX variants (Keel-3, Keel-2) are also provided.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "tanguille-8-ball",
+    "title": "Tanguille/8-ball",
+    "authors": "Tanguille",
+    "date": "2026-11-03",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Tanguille/8-ball"
+    },
+    "repo": "Tanguille/8-ball",
+    "summary": "Rust tool serving typed yes/no, choice and score judgments over MCP, REST and CLI to gate and triage agent work, with an unsure verdict and caching. A 1,119-case public benchmark reports d3 as accurate as Qwen3.8 27B on the cases it decides, at 15 times the speed; the 27B handles unsure cases.",
+    "added": "2026-11-15"
+  },
+  {
+    "id": "caldeirav-sub15-breaker",
+    "title": "caldeirav/sub15-breaker",
+    "authors": "caldeirav",
+    "date": "2026-10-31",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/caldeirav/sub15-breaker"
+    },
+    "repo": "caldeirav/sub15-breaker",
+    "summary": "Research reference implementation comparing a calibrated ModernBERT binary classifier with an LLM reviewer as a pre-execution check on agent tool actions in a simulated banking setting. Uses agentgateway, LangGraph on LM Studio and MLflow. The target is 15 ms classifier decision computation, with one forward pass and no generated tokens.",
+    "added": "2026-11-15"
   }
 ]

@@ -44,6 +44,10 @@
       {
         "id": "state-forking",
         "title": "State Forking & Prefix Reuse"
+      },
+      {
+        "id": "api-specs",
+        "title": "APIs & Specifications"
       }
     ]
   },
@@ -62,6 +66,12 @@
         "title": "Calibration & Reliability"
       }
     ]
+  },
+  {
+    "id": "speech-audio",
+    "title": "Speech & Audio",
+    "emoji": "🧪",
+    "blurb": "System One decision models over audio and speech."
   },
   {
     "id": "foundations",
