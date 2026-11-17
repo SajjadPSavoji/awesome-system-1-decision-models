@@ -2504,5 +2504,98 @@
     "repo": "psantillan/uniselector",
     "summary": "Coding-agent supervisor: objects run with no model, and a decision model wakes the agent only when an essential variable leaves its limits. On a 200 s feed task the agent used 18 turns versus 93 alone, at 25% of the cost; the decision model cost 0.13% to 0.86% of the agent's cost.",
     "added": "2026-11-16"
+  },
+  {
+    "id": "medjev-system-one-medical-vlm",
+    "title": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+    "authors": "Fan Zhang, Hao Wu, Jinyang Wu, Hongyu Qu, et al.",
+    "date": "2026-11-16",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.20992"
+    },
+    "summary": "MedJev maps medical images, questions and candidate answers to decisions in one multimodal forward pass. It removes the upper language layers and generative output, and adds a query-key decision head with an MLP residual. MedJev-4B, built on Qwen3.5-4B, gains 7.93% absolute accuracy and 6.04x end-to-end speedup across four medical benchmarks.",
+    "added": "2026-11-17"
+  },
+  {
+    "id": "system-one-decision-models-malware-detection",
+    "title": "A First Look at System One Decision Models for Malware Detection",
+    "authors": "Pier Mattia Basciano, Giovanni Farina, Salvatore Monteleone",
+    "date": "2026-11-16",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.20699"
+    },
+    "summary": "Evaluates System One decision models on Windows PE malware detection with three readouts (verdict probability, 32 atomic questions with gradient-boosted trees, embedding heads). Proposes S1Mal, an ensemble using CLM-8B. On BODMAS, S1Mal reaches 0.9946 AUROC and detects 93.47% of malware at a realized FPR of 1.45%.",
+    "added": "2026-11-17"
+  },
+  {
+    "id": "do-we-still-need-fine-tuned-classifiers-tdm-gauntlet",
+    "title": "Do We Still Need Fine-Tuned Classifiers? Swapping Typed Decision Models into 24 ACL-Venue Papers",
+    "authors": "Marek Šuppa, Jaroslav Kopčan",
+    "date": "2026-11-15",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.20191"
+    },
+    "summary": "Swaps the predictors of 24 ACL-venue papers for Jev, a typed decision model, keeping each paper's splits and metric; the 46 test sets form TDM-Gauntlet. Zero-shot Jev directly replaced the paper's predictor on 12 of 46 test sets. With 500 labels, calibration and prompt optimization closed a median 72% of the gap.",
+    "added": "2026-11-17"
+  },
+  {
+    "id": "edit-recommendation-editrecbench-decision-gating",
+    "title": "Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?",
+    "authors": "Daisuke Kikuta",
+    "date": "2026-11-16",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.21155",
+      "code": "https://github.com/ntt-dkiku/llm-edit-recommendation"
+    },
+    "summary": "Introduces EditRecBench, built from WildChat-4.8M logs, for predicting user edit requests to LLM agent artifacts. Adds decision model-based gating that filters predictions unlikely to be correct. The trained model outperforms existing decision models and raises pass@5 among shown suggestions by 12-25 points at a gating threshold.",
+    "added": "2026-11-17"
+  },
+  {
+    "id": "system-1-agents-local-reliable-fast",
+    "title": "System 1 agents: a method for local, reliable and fast agentic AI",
+    "authors": "Eleftherios Tzanis, Michail E. Klontzas",
+    "date": "2026-11-16",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.21053",
+      "code": "https://github.com/eltzanis/SystemOneAgents"
+    },
+    "repo": "eltzanis/SystemOneAgents",
+    "summary": "A deterministic compiler turns each tool's schema and request into multiple-choice questions answered by a one-pass decision model, so agents call tools without generating text. On 1,952 requests to 157 biomedical tools, the best System 1 agent chose the right tool or declined correctly for 97.0%, against 95.2% for the best local LLM agent.",
+    "added": "2026-11-17"
+  },
+  {
+    "id": "when-should-decision-models-compare-candidates",
+    "title": "When Should Decision Models Compare Candidates?",
+    "authors": "Fangzhi Li, Quan Shi, Wenting Yang, Yueqiao Chen, et al.",
+    "date": "2026-11-16",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.20335"
+    },
+    "summary": "Compares Pointwise scoring, Setwise scoring and Candidate Attention for decision models selecting agent actions such as tools and web elements. Across five agent-decision benchmarks, Pointwise stays competitive, Setwise is better on some tool-selection and binary tasks, and Candidate Attention does not consistently beat Pointwise. Two synthetic tasks test candidate dependencies.",
+    "added": "2026-11-17"
   }
 ]
