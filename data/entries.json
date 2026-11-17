@@ -2472,5 +2472,37 @@
     "repo": "clouatre-labs/decisions-judge-mcp",
     "summary": "MCP server that gives agents typed decisions about JSON application state in one request: yes/no probability (noul), choice among options, and score on ordered levels. Backed by the TypeSafe System One model (Jev) through its SDK, with an optional Cloudflare Workers AI provider. Includes a fallback envelope when the model is unreachable.",
     "added": "2026-11-16"
+  },
+  {
+    "id": "browser-agent-decision-bench",
+    "title": "decido-ai/browser-agent-decision-bench",
+    "authors": "decido-ai",
+    "date": "2026-11-17",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/decido-ai/browser-agent-decision-bench"
+    },
+    "repo": "decido-ai/browser-agent-decision-bench",
+    "summary": "Replays 1,500 human-recorded Multimodal-Mind2Web steps through Jev Ultrafast's request builder and scores whether a decision model picks the recorded operation and element. Step accuracy: Decido-1 (web-trained) 78.6, Jev 1.14 59.9, Jev 1.13 54.4, Decido-1 (released) 42.5. Includes bootstrap confidence intervals.",
+    "added": "2026-11-16"
+  },
+  {
+    "id": "uniselector",
+    "title": "psantillan/uniselector",
+    "authors": "psantillan",
+    "date": "2026-11-16",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/psantillan/uniselector"
+    },
+    "repo": "psantillan/uniselector",
+    "summary": "Coding-agent supervisor: objects run with no model, and a decision model wakes the agent only when an essential variable leaves its limits. On a 200 s feed task the agent used 18 turns versus 93 alone, at 25% of the cost; the decision model cost 0.13% to 0.86% of the agent's cost.",
+    "added": "2026-11-16"
   }
 ]
