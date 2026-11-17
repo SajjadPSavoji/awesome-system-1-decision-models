@@ -2597,5 +2597,21 @@
     },
     "summary": "Compares Pointwise scoring, Setwise scoring and Candidate Attention for decision models selecting agent actions such as tools and web elements. Across five agent-decision benchmarks, Pointwise stays competitive, Setwise is better on some tool-selection and binary tasks, and Candidate Attention does not consistently beat Pointwise. Two synthetic tasks test candidate dependencies.",
     "added": "2026-11-17"
+  },
+  {
+    "id": "opencode-decisions",
+    "title": "atvari-eu/opencode-decisions",
+    "authors": "atvari-eu",
+    "date": "2026-10-17",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/atvari-eu/opencode-decisions"
+    },
+    "repo": "atvari-eu/opencode-decisions",
+    "summary": "OpenCode plugin that connects System One decision-model judgments (default model Jev) to agent sessions. Covers screening tool results for junk and prompt injection, judgment tools, model routing, done-checks, approvals, semantic search and verdict-based context compaction. No benchmark numbers reported.",
+    "added": "2026-11-17"
   }
 ]
