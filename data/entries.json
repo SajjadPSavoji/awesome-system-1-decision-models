@@ -2629,5 +2629,261 @@
     "repo": "elbruno/ElBruno.AI.Decisions",
     "summary": ".NET 10 SDK for classification, routing, rubric scoring and proposition assessment that returns probability distributions instead of generated text. Provides one IDecisionClient API with packages for Microsoft Foundry (Microsoft-Decision-1), local Ollama System One models and the TypeSafe AI Jev SDK. Version 0.8.0 is published on NuGet.",
     "added": "2026-11-17"
+  },
+  {
+    "id": "contact-center-decision-models",
+    "title": "Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?",
+    "authors": "Md Tahmid Rahman Laskar, Xue-Yong Fu, Shashi Bhushan TN",
+    "date": "2026-11-17",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.22949"
+    },
+    "summary": "Compares nine decision models with thirteen generative LLMs, zero-shot, on eight contact center use cases (six classification, two judging). Many decision models match frontier LLMs on classification. Most rarely choose the no-answer option. Judging quality drops sharply for smaller models, which also show more position bias.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "jev-demos",
+    "title": "mani-aiml/jev-demos",
+    "authors": "mani-aiml",
+    "date": "2026-10-19",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mani-aiml/jev-demos"
+    },
+    "repo": "mani-aiml/jev-demos",
+    "summary": "Demo folders for Jev and other System One models. Jev and Laya grade the same 500 AI-written answers zero-shot, then Laya and Strands Decider 2B are fine-tuned on the same split. Also covers prompt injection of a review gate (Jev vs Claude Haiku 4.5) and a listing-photo checker.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "delvisorlabs-pyro",
+    "title": "DelvisorLabs/Pyro",
+    "authors": "DelvisorLabs",
+    "date": "2026-10-17",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/DelvisorLabs/Pyro"
+    },
+    "repo": "DelvisorLabs/Pyro",
+    "summary": "Self-hosted monitoring harness for System One models. Policies combine pattern checks with semantic questions answered by TypeSafe and return allow, review or block. Includes a CLI, a dashboard with policy playground and trace view, an evaluation lab, a review inbox and an API.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "home-assistant-laya",
+    "title": "allenporter/home-assistant-laya",
+    "authors": "allenporter",
+    "date": "2026-11-17",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/allenporter/home-assistant-laya"
+    },
+    "repo": "allenporter/home-assistant-laya",
+    "summary": "Home Assistant Assist conversation agent on Laya, a non-autoregressive decision model, scoring intents and exposed entities in one forward pass locally. Compound or open-ended requests escalate to a fallback LLM. Reports about 100–250 ms on GPU in the full Assist pipeline.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "jevals",
+    "title": "theyashwanthsai/jevals",
+    "authors": "theyashwanthsai",
+    "date": "2026-09-18",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/theyashwanthsai/jevals"
+    },
+    "repo": "theyashwanthsai/jevals",
+    "summary": "Eval framework that grades saved LLM or agent output against code-defined yes/no, choice and score checks using Jev, returning a confidence with each result. Low-confidence results can be routed to a human or larger model. Research preview; 32 answers cost about $0.0002.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "decisionforge",
+    "title": "Blackteaxx/DecisionForge",
+    "authors": "Blackteaxx",
+    "date": "2026-11-12",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Blackteaxx/DecisionForge"
+    },
+    "repo": "Blackteaxx/DecisionForge",
+    "summary": "Turns a decision scenario into JEV-format Choice, Noul and Score data with checker-based repair, trains native decision models (Unsloth, ms-swift, Laya, OpenJev) and evaluates them against Jev, LLM2Jev, AnyJev and chat baselines over 7 domains and 15 benchmarks. Driven by coding-agent skills.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "codehygiene",
+    "title": "brianbell-x/codehygiene",
+    "authors": "brianbell-x",
+    "date": "2026-11-18",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/brianbell-x/codehygiene"
+    },
+    "repo": "brianbell-x/codehygiene",
+    "summary": "A 23.84 KiB, 1.58-bit System One model for code readability. 35 ternary tensors are compiled deterministically without training data or gradient descent and run in NumPy or the browser across 20+ languages. Outputs a score, archetype probabilities and line-level squiggles; includes an rl_reward for GRPO/PPO loops.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "factbag",
+    "title": "factbag/factbag",
+    "authors": "factbag",
+    "date": "2026-11-18",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/factbag/factbag"
+    },
+    "repo": "factbag/factbag",
+    "summary": "TypeScript library where Jev assesses whether document passages support, contradict or are irrelevant to declared claims. Assessments become evidence in a knowledge base with user rules; conclusions can be true, false, conflicted or unknown, with source passages retained. Early alpha.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "federationjevguard",
+    "title": "nosial/FederationJevGuard",
+    "authors": "nosial",
+    "date": "2026-11-14",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nosial/FederationJevGuard"
+    },
+    "repo": "nosial/FederationJevGuard",
+    "summary": "FederationLib plugin that reviews reports, evidence, entities and content scans with a System One model, by default Jev, to combat spam and scams. It closes reports, classifies evidence and temporarily blacklists repeat offenders only when the model is confident and its answers agree.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "jev-xray",
+    "title": "aishwary-dongre/jev-xray",
+    "authors": "aishwary-dongre",
+    "date": "2026-11-12",
+    "venue": "GitHub",
+    "category": "reliability",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/aishwary-dongre/jev-xray",
+      "project": "https://aishwary-dongre.github.io/jev-xray/"
+    },
+    "repo": "aishwary-dongre/jev-xray",
+    "summary": "Decision forensics for System One models: ablates parts of the state, re-asks the same typed question and measures answer shifts, with leave-one-out and Shapley estimators and a request ledger. On a support ticket, a hosted decision model answered 0.988, and 0.963 with the whole message deleted.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "zils-agent-skills",
+    "title": "ooo-hq/zils-agent-skills",
+    "authors": "ooo-hq",
+    "date": "2026-11-14",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ooo-hq/zils-agent-skills"
+    },
+    "repo": "ooo-hq/zils-agent-skills",
+    "summary": "Claude Code and Cursor plugin with zils-fit and zils-train skills, plus an MCP server. It finds decision calls in a repository, measures Zils on them, prepares data, trains a custom Zils decision model under an approved cost limit, and calls it.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "webtyp-agenteval",
+    "title": "webtyp/agenteval",
+    "authors": "webtyp",
+    "date": "2026-11-16",
+    "venue": "GitHub",
+    "category": "reliability",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/webtyp/agenteval"
+    },
+    "repo": "webtyp/agenteval",
+    "summary": "Go framework that runs each agent scenario N times against local models (a decision model as decider, a small writer model) and reports a success rate. Deterministic checks plus a local decision-model judge score each run; scenarios set a minimum pass count.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "dialogwright",
+    "title": "DialogWright/dialogwright",
+    "authors": "DialogWright",
+    "date": "2026-11-13",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/DialogWright/dialogwright"
+    },
+    "repo": "DialogWright/dialogwright",
+    "summary": "TypeScript framework for voice and chat agents. A fast decision model answers typed questions about what the caller said, every spoken line is pre-approved, code decides next steps, and each action passes a policy gate with a hash-chained audit log. Ships a clinic example with regression and adversarial suites.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "teloplex-reflex",
+    "title": "Teloplex-Inc/reflex",
+    "authors": "Teloplex-Inc",
+    "date": "2026-11-15",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Teloplex-Inc/reflex"
+    },
+    "repo": "Teloplex-Inc/reflex",
+    "summary": "Open learning layer for agent stacks. Reads agent traces into a local ledger, finds recurring work, and is designed to move it to code and small calibrated decision models once outcome evidence supports it. Trace ledger, importers and analysis are built; decision models run in shadow. Pre-1.0.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "dsh-system-one-plugin",
+    "title": "Xunzhuo/dsh-system-one-plugin",
+    "authors": "Xunzhuo",
+    "date": "2026-11-12",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Xunzhuo/dsh-system-one-plugin"
+    },
+    "repo": "Xunzhuo/dsh-system-one-plugin",
+    "summary": "@vllm-sr/dsh plugin for DeepSeek Harness. Fast decision models triage requests, guard risky tool calls, shield and mask data and check each step, while vllm-sr/auto acts as System Two. Demo cards show triage of an unclear request and a guard score of 2.00 of 3 on a dangerous command.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "local-decider",
+    "title": "ziptie-soft/local-decider",
+    "authors": "ziptie-soft",
+    "date": "2026-11-17",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ziptie-soft/local-decider"
+    },
+    "repo": "ziptie-soft/local-decider",
+    "summary": "Local gateway where a small System One decision model answers routine coding-agent questions: permission prompts, command risk, model routing and turn outcomes. YAML policies turn confident answers into actions; uncertain cases fall through to the user or large model. Works with Paseo, Claude Code and Codex; policies start in shadow mode.",
+    "added": "2026-11-18"
   }
 ]
