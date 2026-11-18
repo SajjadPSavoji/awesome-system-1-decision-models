@@ -2885,5 +2885,37 @@
     "repo": "ziptie-soft/local-decider",
     "summary": "Local gateway where a small System One decision model answers routine coding-agent questions: permission prompts, command risk, model routing and turn outcomes. YAML policies turn confident answers into actions; uncertain cases fall through to the user or large model. Works with Paseo, Claude Code and Codex; policies start in shadow mode.",
     "added": "2026-11-18"
+  },
+  {
+    "id": "jepa-agent-decision",
+    "title": "Tusharaws/jepa-agent-decision",
+    "authors": "Tusharaws",
+    "date": "2026-11-18",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Tusharaws/jepa-agent-decision"
+    },
+    "repo": "Tusharaws/jepa-agent-decision",
+    "summary": "Tests whether judging a JEPA-style predicted tool result beats judging the call alone, on ALFWorld and AgentProcessBench. On held-out tau2, AUC rises from 0.489 to 0.662 with CLM-style heads and from 0.724 to 0.827 with a plain MLP. On ALFWorld, a learned selector raises games won from 63.4% to 72.4%.",
+    "added": "2026-11-18"
+  },
+  {
+    "id": "dsh-system-one-plugin-2",
+    "title": "semantic-router/dsh-system-one-plugin",
+    "authors": "semantic-router",
+    "date": "2026-11-03",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/semantic-router/dsh-system-one-plugin"
+    },
+    "repo": "semantic-router/dsh-system-one-plugin",
+    "summary": "Plugin for DeepSeek Harness that adds a System One layer of fast decision models to the agent loop. They triage requests, guard tool calls, shield, mask and check each step, while System Two (vllm-sr/auto) does the slower reasoning. Distributed as an npm package with a live demo.",
+    "added": "2026-11-18"
   }
 ]
