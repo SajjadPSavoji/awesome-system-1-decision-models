@@ -2613,5 +2613,21 @@
     "repo": "atvari-eu/opencode-decisions",
     "summary": "OpenCode plugin that connects System One decision-model judgments (default model Jev) to agent sessions. Covers screening tool results for junk and prompt injection, judgment tools, model routing, done-checks, approvals, semantic search and verdict-based context compaction. No benchmark numbers reported.",
     "added": "2026-11-17"
+  },
+  {
+    "id": "elbruno-ai-decisions",
+    "title": "elbruno/ElBruno.AI.Decisions",
+    "authors": "elbruno",
+    "date": "2026-09-22",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/elbruno/ElBruno.AI.Decisions"
+    },
+    "repo": "elbruno/ElBruno.AI.Decisions",
+    "summary": ".NET 10 SDK for classification, routing, rubric scoring and proposition assessment that returns probability distributions instead of generated text. Provides one IDecisionClient API with packages for Microsoft Foundry (Microsoft-Decision-1), local Ollama System One models and the TypeSafe AI Jev SDK. Version 0.8.0 is published on NuGet.",
+    "added": "2026-11-17"
   }
 ]
