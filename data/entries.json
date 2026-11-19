@@ -2933,5 +2933,54 @@
     },
     "summary": "Decision2Care is a text-free clinical agent. A decision model assigns a probability to each permitted EHR action, and fixed rules execute the most probable one. On 546 emergency admissions across 12 diseases it reached 86.5% diagnostic accuracy versus 86.1% for MIRA-v2, with a median of 2.2 s per work-up versus 92-100 s.",
     "added": "2026-11-18"
+  },
+  {
+    "id": "jeveration-system-one-models-generate",
+    "title": "Jeveration: System One Models Now Generate",
+    "authors": "Yuhe Liu, Qi Li, Shihua Zhang, Xinchao Wang",
+    "org": "National University of Singapore",
+    "date": "2026-11-18",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.24738",
+      "code": "https://github.com/Carol-lyh/Jeveration"
+    },
+    "summary": "Builds on a frozen vision-language model and conditions all positions on a shared random state, so one checkpoint does text-to-image, image-to-image and dense prediction, each in one forward pass. Generates a 512x512 image in 78 ms, up to 122x faster than existing unified models, with competitive image quality.",
+    "added": "2026-11-19"
+  },
+  {
+    "id": "jetriever-agent-memory-retrieval-utility",
+    "title": "Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility",
+    "authors": "Ruizhe Li, Licheng Zhang, Mingxuan Du, Zhendong Mao",
+    "org": "University of Science and Technology of China (USTC)",
+    "date": "2026-11-16",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.21478",
+      "code": "https://github.com/imlrz/Jetriever"
+    },
+    "summary": "Replaces similarity search with full-pool utility scoring: the Jev decision model gives each stored memory a probability of being useful. On InMind's 125 indirect-query tasks the gold exchange ranks first in 84.8% of cases (1.6% for BM25), with 76.0% end-to-end Application. MemoryAgentBench four-dimension average rises from 44.3% to 55.4%.",
+    "added": "2026-11-19"
+  },
+  {
+    "id": "vanguard-trust-the-draft-speculative-vl-agents",
+    "title": "Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents",
+    "authors": "Hanqi Mao, Jiajun Fan, Ruihan Guo, Shuaike Shen, et al.",
+    "date": "2026-11-18",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.23917"
+    },
+    "summary": "Training-free judge: a general decision model, with the screenshot in view, gives each candidate step from a small draft model a probability of being right in one forward pass. The best candidate is kept above a threshold, otherwise the large model writes the step. On web, mobile and embodied agents, a 2B draft is at least as accurate as its 8B target.",
+    "added": "2026-11-19"
   }
 ]
