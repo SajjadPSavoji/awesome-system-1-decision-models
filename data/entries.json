@@ -3060,5 +3060,55 @@
     "repo": "OmniJev/awesome-jev-papers",
     "summary": "Curated list of research papers on Jev, TypeSafe's System One model, and open models built in its shape. Sections cover surveys, open decision models, benchmarks, judges, calibration, robustness, agents and applications. README reports 228 papers.",
     "added": "2026-11-20"
+  },
+  {
+    "id": "reflex-rag",
+    "title": "romain-cll/reflex-rag",
+    "authors": "romain-cll",
+    "date": "2026-10-08",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/romain-cll/reflex-rag"
+    },
+    "repo": "romain-cll/reflex-rag",
+    "summary": "Replaces the LLM judge in an agent retrieval loop with a system-one decision model (Jev). On a 60-question held-out test split, it matches the Claude Haiku 5.5 low-effort loop (86.8% context complete). Median retrieval is about 10x faster (0.68 s vs 6.45 s) and 58% cheaper. Includes evals, traces and a measured fallback fix.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "sample-decision-models-on-amazon-eks",
+    "title": "aws-samples/sample-decision-models-on-amazon-eks",
+    "authors": "aws-samples",
+    "org": "AWS",
+    "date": "2026-10-26",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/aws-samples/sample-decision-models-on-amazon-eks"
+    },
+    "repo": "aws-samples/sample-decision-models-on-amazon-eks",
+    "summary": "Sample that runs the Strands Decider 2B decision model on Amazon EKS Auto Mode, on Graviton or optional GPU nodes. A Strands triage agent escalates low-confidence answers to Amazon Bedrock. Reported on the routing-100 test set: 0.81 route accuracy, about 0.47 s per decision on CPU and about 0.16 s on an A10G GPU.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "langchain-nace",
+    "title": "nace-ai/langchain-nace",
+    "authors": "nace-ai",
+    "org": "Nace",
+    "date": "2026-10-29",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nace-ai/langchain-nace"
+    },
+    "repo": "nace-ai/langchain-nace",
+    "summary": "LangChain integration for Drex, Nace's decision models. It provides a classifier, router, LangGraph edge and agent middleware. Drex answers typed questions (yes/no, choice, score) with a probability for every option instead of generated text. Used to route requests, pick models, or check tool calls before they run.",
+    "added": "2026-11-20"
   }
 ]
