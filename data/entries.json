@@ -2982,5 +2982,83 @@
     },
     "summary": "Training-free judge: a general decision model, with the screenshot in view, gives each candidate step from a small draft model a probability of being right in one forward pass. The best candidate is kept above a threshold, otherwise the large model writes the step. On web, mobile and embodied agents, a 2B draft is at least as accurate as its 8B target.",
     "added": "2026-11-19"
+  },
+  {
+    "id": "mm-systemonebias",
+    "title": "MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models",
+    "authors": "Jinzhe Li, Qi Wang, Dandan Guo, Li Liu, et al.",
+    "date": "2026-11-19",
+    "venue": "Preprint",
+    "category": "reliability",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.26557"
+    },
+    "summary": "Evaluates 13 models on 5,323 original instances from nine public datasets and 11 task scenarios, using six paired interventions (option order, option label, external judgment, image-text description, irrelevant information, rating scale). Decision models are more stable than their backbones under option-label, irrelevant-information and rating-scale changes in all seven pairs.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "system-one-rsi",
+    "title": "System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice",
+    "authors": "Qingxu Fu, Xuanfa Jin, Ziqian Chen, Zhaoyang Liu, et al.",
+    "org": "Alibaba Token Foundry",
+    "date": "2026-11-19",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.26007"
+    },
+    "summary": "A decision model maps visual observations to structured judgments and a decision tree converts them to timed actions online. Offline, reasoning agents revise prompts and tree and train the model. With a 27B decision model, mean Snake score rises from 1.30 to 7.35. Also tested in Zenless Zone Zero and Black Myth: Wukong.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "looproute",
+    "title": "Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents",
+    "authors": "Zeming Yu, Huamin Ma, Yingyu Chen, Yuan Sun, et al.",
+    "date": "2026-11-19",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.25363"
+    },
+    "summary": "LoopRoute lets the decision model act by default and hands control to an LLM when recurring state-action pairs signal a stall, then returns control. It needs no training or confidence calibration. Across three benchmarks and seven LLMs, mean gains over standalone Jev are 21.0% (ALFWorld), 60.1% (MapReader) and 30.1% (TextWorld cooking).",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "finveriqa",
+    "title": "FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification",
+    "authors": "Meenakshi Rajpurohit, Anna Phan, Ravikumar Komandur Narayanan, Gunanidhi Ramakrishnan, et al.",
+    "date": "2026-11-18",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.25071",
+      "code": "https://github.com/SJSU-CMPE259/AI-Stock-Research-and-Earnings-Assistant"
+    },
+    "summary": "A financial QA prototype where a compact typed-decision model (Laya) routes questions and screens advice requests, Python computes numbers, and Mistral-7B writes cited answers. In live experiments Laya routed better than Mistral-7B (0.85 vs. 0.52; overall 0.86 vs. 0.68). DeepSeek-R1-8B decided better (0.79 vs. 0.68) but about 9.9 times more slowly.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "awesome-jev-papers",
+    "title": "OmniJev/awesome-jev-papers",
+    "authors": "OmniJev",
+    "date": "2026-09-28",
+    "venue": "GitHub",
+    "category": "foundations",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/OmniJev/awesome-jev-papers"
+    },
+    "repo": "OmniJev/awesome-jev-papers",
+    "summary": "Curated list of research papers on Jev, TypeSafe's System One model, and open models built in its shape. Sections cover surveys, open decision models, benchmarks, judges, calibration, robustness, agents and applications. README reports 228 papers.",
+    "added": "2026-11-20"
   }
 ]
