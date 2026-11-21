@@ -3110,5 +3110,103 @@
     "repo": "nace-ai/langchain-nace",
     "summary": "LangChain integration for Drex, Nace's decision models. It provides a classifier, router, LangGraph edge and agent middleware. Drex answers typed questions (yes/no, choice, score) with a probability for every option instead of generated text. Used to route requests, pick models, or check tool calls before they run.",
     "added": "2026-11-20"
+  },
+  {
+    "id": "karpo-browser",
+    "title": "karpo-browser",
+    "authors": "machinepulse-ai",
+    "date": "2026-11-20",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/machinepulse-ai/karpo-browser"
+    },
+    "repo": "machinepulse-ai/karpo-browser",
+    "summary": "Browser for AI agents that splits work in two: a decision model (System 1) picks one choice per step among the page's numbered options over the System One protocol, while the agent's LLM (System 2) plans, reads and answers. Ships as a TypeScript library, CLI, MCP server and Claude Code plugin.",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "laya-forge",
+    "title": "laya-forge",
+    "authors": "devjothish",
+    "date": "2026-09-23",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/devjothish/laya-forge",
+      "model": "https://huggingface.co/Jojoarumugam/laya-agentguard"
+    },
+    "repo": "devjothish/laya-forge",
+    "summary": "One-command loop to fine-tune, temperature-calibrate and threshold-fit Laya, an open-weights System One model, on your own decisions. A gate against stock Laya on a holdout fails the run if the model is not good enough. Exports a checkpoint and a guard that allows, escalates or blocks agent tool calls; laya-agentguard is published.",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "invariantone",
+    "title": "JEV InvariantOne: Order-Equivariant Decision Model & Zero-Bias Action Routing for AI Agents",
+    "authors": "tradertanmay",
+    "date": "2026-10-17",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "model",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tradertanmay/InvariantOne",
+      "model": "https://huggingface.co/TanmaySah/InvariantOne-v1"
+    },
+    "repo": "tradertanmay/InvariantOne",
+    "summary": "Decision model that encodes each candidate option independently on a Qwen3.5-4B-Base backbone with LoRA and a comparative head, so scores are permutation-equivariant by construction. Audit: distributional TVD 0.000000 across tested permutations; 1.56% top-choice flip rate in tied cases. Output probabilities use a frozen temperature of 1.0091.",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "jev-search",
+    "title": "jev-search",
+    "authors": "AnthonyDavidAdams",
+    "date": "2026-09-25",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AnthonyDavidAdams/jev-search"
+    },
+    "repo": "AnthonyDavidAdams/jev-search",
+    "summary": "Python library and CLI for agentic search where pages are fetched and parsed deterministically and a calibrated decision model (Jev, or Laya locally) scores only candidate links as options, with 'none of these' allowed. Two pilots: 847 pages walked for $0.38; 311 policy classifications at 99.4% agreement with human review for $0.0066.",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "judgment",
+    "title": "judgment",
+    "authors": "chussenot",
+    "date": "2026-11-21",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/chussenot/judgment"
+    },
+    "repo": "chussenot/judgment",
+    "summary": "Rust crate and jud CLI for typed judgments from System One models. A decision is a .jud rubric file or Rust types; answers are verified before reading, probabilities typed, and decisions testable without a key via recorded answers. jud record, eval and tune grade recordings against labels and propose gate thresholds. Includes a Claude Code plugin.",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "smart-request-router",
+    "title": "Smart Request Router: System 1 / System 2",
+    "authors": "Leito2",
+    "date": "2026-11-20",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Leito2/smart-request-router"
+    },
+    "repo": "Leito2/smart-request-router",
+    "summary": "Fintech support router where a calibrated decision model answers confident cases and escalates the rest to a LangGraph agent. SetFit System 1 resolves 53-66% of messages at about 87-88% selective accuracy, p95 about 50 ms. Fine-tuned Laya did not beat SetFit (test coverage 54% vs 66%); a small local LLM as System 2 did not significantly beat System 1.",
+    "added": "2026-11-21"
   }
 ]
