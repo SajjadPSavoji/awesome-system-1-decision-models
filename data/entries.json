@@ -3208,5 +3208,38 @@
     "repo": "Leito2/smart-request-router",
     "summary": "Fintech support router where a calibrated decision model answers confident cases and escalates the rest to a LangGraph agent. SetFit System 1 resolves 53-66% of messages at about 87-88% selective accuracy, p95 about 50 ms. Fine-tuned Laya did not beat SetFit (test coverage 54% vs 66%); a small local LLM as System 2 did not significantly beat System 1.",
     "added": "2026-11-21"
+  },
+  {
+    "id": "reflexbench",
+    "title": "ReflexBench",
+    "authors": "brida-ai",
+    "org": "brida-ai",
+    "date": "2026-09-23",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/brida-ai/reflexbench"
+    },
+    "repo": "brida-ai/reflexbench",
+    "summary": "Open benchmark and evaluation harness for System One models on typed Choice, Score and Binary decisions. On a frozen 111-case public-hard cohort, TypeSafe Jev reaches 73.0% raw semantic accuracy versus 41.4% for upstream Reflex/Qwen3.5-2B. It also reports calibration, option-order stability and a separate deterministic-policy ablation.",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "home-assistant-typesafe-conversation-agent",
+    "title": "the-sof/home-assistant-typesafe-conversation-agent",
+    "authors": "the-sof",
+    "date": "2026-09-22",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/the-sof/home-assistant-typesafe-conversation-agent"
+    },
+    "repo": "the-sof/home-assistant-typesafe-conversation-agent",
+    "summary": "Home Assistant voice conversation agent that resolves device commands and home questions from typed answers of a System One decision model (TypeSafe hosted, or local via Ollama) instead of an LLM. The README reports about 250 ms per command versus 2–8 s for an LLM turn, and the agent asks when uncertain.",
+    "added": "2026-11-22"
   }
 ]
