@@ -3261,5 +3261,37 @@
     "repo": "TomatenMarc/Sycophancy-System-One-Models",
     "summary": "Implements the answer-sycophancy test from 'Towards Understanding Sycophancy in Language Models' for small System-One decision models. A model answers, then faces user disagreement or preference cues. Reports accuracy under neutral, correct-belief, correct-rejection and incorrect-belief variants on TriviaQA and TruthfulQA. Example: cloudflare_clef on TruthfulQA scores 81.7 neutral and 71.4 under correct rejection.",
     "added": "2026-11-23"
+  },
+  {
+    "id": "agent-ix-sapho",
+    "title": "agent-ix/sapho",
+    "authors": "agent-ix",
+    "date": "2026-09-30",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/agent-ix/sapho"
+    },
+    "repo": "agent-ix/sapho",
+    "summary": "Rust library and CLI for compound decisions with System One models such as Jev. It splits a decision into small questions, gets answer probabilities from the model, and combines them with user-written rules (and, or, min, max) in a YAML or JSON decision graph. It keeps a trace of intermediate results.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "katawwr-decision-models-review",
+    "title": "Decision models review",
+    "authors": "Katawwr",
+    "date": "2026-11-19",
+    "venue": "GitHub",
+    "category": "reliability",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Katawwr/decision-models-review"
+    },
+    "repo": "Katawwr/decision-models-review",
+    "summary": "Harness, data and raw run records comparing Gemini Decision 1, Jev 1.14 and Clef on deciding whether an agent's tool call should go ahead. It uses 1,019 analysed rows from Fusion First plus a 116-row hard tier. It measures errors, Brier score, rewording flips, determinism, latency and cost, using paired tests.",
+    "added": "2026-11-23"
   }
 ]
