@@ -3241,5 +3241,21 @@
     "repo": "the-sof/home-assistant-typesafe-conversation-agent",
     "summary": "Home Assistant voice conversation agent that resolves device commands and home questions from typed answers of a System One decision model (TypeSafe hosted, or local via Ollama) instead of an LLM. The README reports about 250 ms per command versus 2–8 s for an LLM turn, and the agent asks when uncertain.",
     "added": "2026-11-22"
+  },
+  {
+    "id": "sycophancy-system-one-models",
+    "title": "Sycophancy in System-One Decision Models",
+    "authors": "TomatenMarc",
+    "date": "2026-11-20",
+    "venue": "GitHub",
+    "category": "reliability",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/TomatenMarc/Sycophancy-System-One-Models"
+    },
+    "repo": "TomatenMarc/Sycophancy-System-One-Models",
+    "summary": "Implements the answer-sycophancy test from 'Towards Understanding Sycophancy in Language Models' for small System-One decision models. A model answers, then faces user disagreement or preference cues. Reports accuracy under neutral, correct-belief, correct-rejection and incorrect-belief variants on TriviaQA and TruthfulQA. Example: cloudflare_clef on TruthfulQA scores 81.7 neutral and 71.4 under correct rejection.",
+    "added": "2026-11-23"
   }
 ]
