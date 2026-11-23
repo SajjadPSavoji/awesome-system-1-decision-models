@@ -3293,5 +3293,81 @@
     "repo": "Katawwr/decision-models-review",
     "summary": "Harness, data and raw run records comparing Gemini Decision 1, Jev 1.14 and Clef on deciding whether an agent's tool call should go ahead. It uses 1,019 analysed rows from Fusion First plus a 116-row hard tier. It measures errors, Brier score, rewording flips, determinism, latency and cost, using paired tests.",
     "added": "2026-11-23"
+  },
+  {
+    "id": "efficient-nl-to-ltl-system-one",
+    "title": "Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI",
+    "authors": "Oliver Schön, Adrien Banse, John Lygeros, Lars Lindemann",
+    "date": "2026-11-20",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27489"
+    },
+    "summary": "Breaks natural-language-to-LTL translation into questions with pre-defined answers and answers them with a System-One classifier instead of generating text. On three benchmarks it matches or exceeds the accuracy of the best local LLMs at up to one order of magnitude lower runtime and energy. It generalizes to unseen atomic propositions and temporal patterns.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "decision-columns-interpretable-embeddings",
+    "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
+    "authors": "Aadharsh Kannan, Robert Bruckner, Philip A. Bernstein",
+    "date": "2026-11-20",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27910"
+    },
+    "summary": "Builds embeddings from decision columns, each holding a decision model's calibrated yes/no/not-stated answer to a natural-language question. Similarity decomposes into per-question contributions. On WDC Products and STaRK-Amazon, question-space retrieval matches dense candidate generation in a retrieve-then-verify matcher. A small network predicts the vector from a dense embedding at roughly 1/200 the cost.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "bel-step-level-policy-improvement-visual-agents",
+    "title": "Bel: Step-Level Policy Improvement of Visual Agents Without Training",
+    "authors": "Jiajun Fan, Ziwen Wang, Zhaoyu Zhu, Changyi Yang, et al.",
+    "date": "2026-11-20",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27222"
+    },
+    "summary": "Marks each candidate action on its own copy of the screenshot and asks a decision model for the probability that executing it is right. It overrides greedy decoding only when greedy scores below a threshold. It beats greedy, voting, CATTS and GUI-Critic-R1 on recorded GUI steps, and raises live AndroidWorld and MiniWoB++ success and robot-pointing success.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "decision-models-general-purpose-prm",
+    "title": "Decision Models Are General-Purpose Process Reward Models",
+    "authors": "Jiajun Fan, Qinglong Zheng, Ziwen Wang, Bangji Yang, et al.",
+    "date": "2026-11-20",
+    "venue": "Preprint",
+    "category": "teacher",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27068"
+    },
+    "summary": "DM-PRM asks a yes/no decision model one question per step and adds the standardised answers to the advantage, with no step labels, fine-tuning or critic. With Qwen2.5-1.5B it lifts GRPO by over twenty points on ALFWorld and over ten on WebShop. It also improves GiGPO and GraphGPO.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "percentile-ranked-triage",
+    "title": "soh-arch/percentile-ranked-triage",
+    "authors": "soh-arch",
+    "date": "2026-11-20",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/soh-arch/percentile-ranked-triage"
+    },
+    "repo": "soh-arch/percentile-ranked-triage",
+    "summary": "Uses System One models (decider 0.8b, 2b, 4b) to rank many cases by urgency. On 30 EC inquiries with 3 urgency levels, pairwise order agreement was 97.9% (4b) and 95.1% (2b and 0.8b). Per-item time was 690, 304 and 209 ms. The repo also covers question wording and label language, and includes a demo and an implementation guide.",
+    "added": "2026-11-23"
   }
 ]
