@@ -3400,5 +3400,96 @@
     },
     "summary": "Measures how image placement (prefix, pre-question, pre-options, suffix) affects Jev-style system-1 decision models that read a choice from a single prefill. Suffix placement flips 41.0% of decisions and lowers accuracy by 18.6 points. Proposes prefix–question averaging (P+Q), a two-forward readout at least as accurate as prefix.",
     "added": "2026-11-23"
+  },
+  {
+    "id": "triage-accuracy-decision-models",
+    "title": "Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications",
+    "authors": "Marvin Kopka, Austen El-Osta, Christoph Kollwitz, Felix Balzer, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31012"
+    },
+    "summary": "Evaluates 16 decision models (14 open-weight, 2 proprietary) that assign a probability to each triage category, on 233 synthetic and 10,000 real-world cases (163,728 assessments). Best models triaged 72.1% of synthetic cases correctly and agreed with an existing algorithm in 56.1% of real-world cases. Best model reached AUROC 0.87 for early emergency recognition.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "omnidecisionbench",
+    "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+    "authors": "Tianxiang Gao, Jinzhe Li, Yue Zhou, Dandan Guo, et al.",
+    "date": "2026-11-21",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28924"
+    },
+    "summary": "Benchmark of multimodal System One models: 45 datasets (192,975 records), five capability families, twelve angles, four typed interfaces, scoring accuracy and candidate-probability calibration. Across three System One models and two general VLMs, Jev 1.14 reaches 80.14% accuracy and 4.50% ECE15; general VLMs lead ordinal grading. Adds diagnostics on presentation, evidence and dataset shift.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "jevnavagent",
+    "title": "JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology",
+    "authors": "Yonghuang Wu, Zhenyang Liang, Pengfei Wang, Yize Ma, et al.",
+    "date": "2026-11-21",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28766"
+    },
+    "summary": "2B-parameter agent predicting distributions over decision spaces in one forward pass (0 generated tokens), with factorized stopping, candidate and answer heads, offline counterfactual alignment and online Traj-GRPO. On Clean Visual WSI-VQA it reaches 51.57% multi-scale overall accuracy at 5.63s vs. 66.64-70.04s for frontier APIs; CAMELYON16 localization 22.45%.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "nightwatch-proactive-perception",
+    "title": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents",
+    "authors": "Jiaqi Su, Jie-Jing Shao, Yichen Liu, Long-Kai Huang, et al.",
+    "date": "2026-11-21",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28947"
+    },
+    "summary": "NightWatch pairs a VLM computer-use agent with NightWatch-0.8B, a System-1 model that monitors the interface stream and wakes or interrupts the agent. On OSWorld-Verified it cuts non-reasoning wall-clock time by 33% and wasted time by 53% at on-par success; DynaCU-Bench success rises from 39.5% to 44.2%.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "legal-is-not-good-hexfolk",
+    "title": "Legal Is Not Good: A Pre-Registered Benchmark of Low-Cost Language and Decision Models on a New Strategy Game",
+    "authors": "Federico Lucca",
+    "date": "2026-11-21",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28713"
+    },
+    "summary": "Pre-registered benchmark on hexfolk, a new two-player strategy game. Two small open language models lose every game to a rule player; two native decision models never play an invalid move and both beat random, one losing all 50 games to the rule player. A free 60 ms-per-move search outplays every paid model.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "git-ontology-agent",
+    "title": "gogoymh/git-ontology-agent",
+    "authors": "gogoymh",
+    "date": "2026-11-23",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/gogoymh/git-ontology-agent"
+    },
+    "repo": "gogoymh/git-ontology-agent",
+    "summary": "Agent where each user request is a git branch and an ontology decides what to redo and how to merge. A decision model judges how a new request relates to the one in progress: supplement, correction, independent, cancel or progress. Supports Typesafe Jev, OpenAI, Gemini and Cloudflare decision models.",
+    "added": "2026-11-24"
   }
 ]
