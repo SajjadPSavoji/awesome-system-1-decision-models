@@ -3369,5 +3369,36 @@
     "repo": "soh-arch/percentile-ranked-triage",
     "summary": "Uses System One models (decider 0.8b, 2b, 4b) to rank many cases by urgency. On 30 EC inquiries with 3 urgency levels, pairwise order agreement was 97.9% (4b) and 95.1% (2b and 0.8b). Per-item time was 690, 304 and 209 ms. The repo also covers question wording and label language, and includes a demo and an implementation guide.",
     "added": "2026-11-23"
+  },
+  {
+    "id": "decision-guided-efficient-rtl-generation",
+    "title": "When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation",
+    "authors": "Feiyang Pan, Shenghe Zheng, Pengfei Xiao, Chunyan Yin, et al.",
+    "org": "Southeast University; The Hong Kong University of Science and Technology; University of Sheffield",
+    "date": "2026-11-21",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28667"
+    },
+    "summary": "Adaptive harness for LLM-generated RTL that uses a specialized decision model to accept high-scoring initial implementations, allocate repair versus regeneration, and rank candidates. With DeepSeek, mean Pass@1 improves by 5.4–7.1 points over initial implementations on three benchmarks. Estimated inference cost falls 11.0–14.3% versus a testbench-guided repair baseline.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "where-the-image-sits-vision-text-order-bias-jev",
+    "title": "Where the Image Sits: Vision-Text Order Bias in Jev",
+    "authors": "Youzhi Zhang",
+    "date": "2026-11-21",
+    "venue": "Preprint",
+    "category": "reliability",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28535"
+    },
+    "summary": "Measures how image placement (prefix, pre-question, pre-options, suffix) affects Jev-style system-1 decision models that read a choice from a single prefill. Suffix placement flips 41.0% of decisions and lowers accuracy by 18.6 points. Proposes prefix–question averaging (P+Q), a two-forward readout at least as accurate as prefix.",
+    "added": "2026-11-23"
   }
 ]
