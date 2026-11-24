@@ -3491,5 +3491,37 @@
     "repo": "gogoymh/git-ontology-agent",
     "summary": "Agent where each user request is a git branch and an ontology decides what to redo and how to merge. A decision model judges how a new request relates to the one in progress: supplement, correction, independent, cancel or progress. Supports Typesafe Jev, OpenAI, Gemini and Cloudflare decision models.",
     "added": "2026-11-24"
+  },
+  {
+    "id": "agent-fastpath",
+    "title": "abhishekswe/agent-fastpath",
+    "authors": "abhishekswe",
+    "date": "2026-09-21",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/abhishekswe/agent-fastpath"
+    },
+    "repo": "abhishekswe/agent-fastpath",
+    "summary": "MCP server that gives coding agents a decision layer built on TypeSafe Jev, a System One model. Deterministic rules run first, then Jev returns typed decisions with calibrated probabilities (accept, review or escalate). Presets cover ship gates, risk checks and file triage. In its benchmark the agent read 408 tokens instead of 35,256.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "surety",
+    "title": "siddharthprakash1/surety",
+    "authors": "siddharthprakash1",
+    "date": "2026-11-24",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/siddharthprakash1/surety"
+    },
+    "repo": "siddharthprakash1/surety",
+    "summary": "Web computer-use agent harness. A local decision model (Kev-4B) picks each step's action from an enumerated list, and a conformal risk-control gate either acts or escalates to an LLM supervisor. On WebJev, test_shift ECE goes from 0.114 (first run) to 0.077 (debiased with temperature scaling).",
+    "added": "2026-11-24"
   }
 ]
