@@ -3523,5 +3523,85 @@
     "repo": "siddharthprakash1/surety",
     "summary": "Web computer-use agent harness. A local decision model (Kev-4B) picks each step's action from an enumerated list, and a conformal risk-control gate either acts or escalates to an LLM supervisor. On WebJev, test_shift ECE goes from 0.114 (first run) to 0.077 (debiased with temperature scaling).",
     "added": "2026-11-24"
+  },
+  {
+    "id": "soars-system-one-assisted-reranking",
+    "title": "SOARS: System One Assisted Reranking for Agentic Search",
+    "authors": "Amin Bigdeli, Liye Fu, Fattane Zarrinkalam, Joel Stremmel, et al.",
+    "org": "University of Waterloo; Thomson Reuters Labs; University of Guelph",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32917"
+    },
+    "summary": "Training-free framework that uses a System One model for fast, calibrated relevance estimation in deep search agents. It selects passages and reranks candidates in a single call at each search step. On BrowseComp-Plus, GPT-5.4 Mini accuracy rises from 73.9% to 84.7% and search calls fall from 23 to 14.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "eegjev-multi-task-eeg-qa",
+    "title": "EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering",
+    "authors": "Dengzhe Hou, Kazunori D. Yamada",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32100",
+      "code": "https://github.com/dengzhe-hou/EEGJev"
+    },
+    "repo": "dengzhe-hou/EEGJev",
+    "summary": "Fast decision model that scores candidate answers to EEG questions in one pass, released with EEGJev-Bench (six question types, 19 public EEG sources). Across 13 test sources it selected a label for the requested attribute with 99.70% accuracy (49.20% under uniform choice). Balanced accuracy for the specific answer was 62.04%.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "training-decision-models-simulating-human-respondents",
+    "title": "Training decision models for simulating human respondents",
+    "authors": "Davood Wadi, Yu Ma",
+    "org": "McGill University",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31613"
+    },
+    "summary": "Updates decision-model (System One) weights on historical respondent-level choice microdata by conditional maximum likelihood, without target-study data. Across three model scales, training on two discrete choice experiments lowers treatment-effect error by 22% to 89% on four held-out studies from new domains. A small choice-trained model beats a larger off-the-shelf model on three of four.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "control-flow-tax-specialized-decision-routing",
+    "title": "The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows",
+    "authors": "Zhikai Cheng, Shuanghu Wang, Li Jiang",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32365"
+    },
+    "summary": "Evaluates a heterogeneous agent architecture in which Jev, a specialized System 1 decision model, controls finite actions while Sol generates documents. Across four software tasks (480 valid runs), full routing cut mean cost by 49.6% and elapsed time by 33.2% on the initial task, where control-flow routing was 42.5% of baseline reference cost.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "contextual-guard",
+    "title": "yogur/contextual-guard",
+    "authors": "yogur",
+    "date": "2026-11-24",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/yogur/contextual-guard"
+    },
+    "repo": "yogur/contextual-guard",
+    "summary": "Python library that uses System One decision models (hosted Jev, local Clef-Flash) to label proposed agent actions authorized, unauthorized or insufficient_evidence. It ships a benchmark on AgentDojo traces. Both models completed 10,357 static replay decisions. On 691 adjudicated disagreements, Jev allowed 130/171 unauthorized actions and Clef allowed 112/171.",
+    "added": "2026-11-25"
   }
 ]
