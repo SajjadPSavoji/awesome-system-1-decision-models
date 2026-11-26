@@ -3603,5 +3603,53 @@
     "repo": "yogur/contextual-guard",
     "summary": "Python library that uses System One decision models (hosted Jev, local Clef-Flash) to label proposed agent actions authorized, unauthorized or insufficient_evidence. It ships a benchmark on AgentDojo traces. Both models completed 10,357 static replay decisions. On 691 adjudicated disagreements, Jev allowed 130/171 unauthorized actions and Clef allowed 112/171.",
     "added": "2026-11-25"
+  },
+  {
+    "id": "decision-agent-kit",
+    "title": "decision-agent-kit",
+    "authors": "urzuahq",
+    "date": "2026-11-23",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/urzuahq/decision-agent-kit"
+    },
+    "repo": "urzuahq/decision-agent-kit",
+    "summary": "Tooling that lets Claude Code and Codex harnesses ask a decision model about a session. A stop check asks whether a turn is really done, after rules read edits and test results. Trimming tool output and a shell risk gate were replayed over recorded sessions and parked.",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "eventum-jev-builds",
+    "title": "Jev builds",
+    "authors": "EventumAI",
+    "date": "2026-11-25",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/EventumAI/jev-builds"
+    },
+    "repo": "EventumAI/jev-builds",
+    "summary": "Index of builds that put Jev on one decision and measure it against another approach. A PDF table-of-contents search returned supporting pages in 59 of 60 runs at about 13x lower cost than gpt-6.1-sol. A clause filter skipped 31.5% of clauses and lost 4 of 378 provisions.",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "lisa-pr-auditor",
+    "title": "LISA: Leak, Injection & Simplicity Auditor",
+    "authors": "turenlabs",
+    "date": "2026-11-24",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/turenlabs/lisa"
+    },
+    "repo": "turenlabs/lisa",
+    "summary": "GitHub Action that asks Jev yes/no questions about each part of a pull request diff: added secrets, security vulnerabilities, unneeded complexity and prompt injection. It also compares files that look duplicated. It comments on the exact line and fails the check on findings. Repositories can add custom questions.",
+    "added": "2026-11-26"
   }
 ]
