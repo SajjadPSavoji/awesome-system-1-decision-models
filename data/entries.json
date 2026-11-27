@@ -3651,5 +3651,101 @@
     "repo": "turenlabs/lisa",
     "summary": "GitHub Action that asks Jev yes/no questions about each part of a pull request diff: added secrets, security vulnerabilities, unneeded complexity and prompt injection. It also compares files that look duplicated. It comments on the exact line and fails the check on findings. Repositories can add custom questions.",
     "added": "2026-11-26"
+  },
+  {
+    "id": "jev-harness",
+    "title": "jev-harness",
+    "authors": "PromtEngineer",
+    "date": "2026-09-24",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/PromtEngineer/jev-harness"
+    },
+    "repo": "PromtEngineer/jev-harness",
+    "summary": "Pi agent harness using TypeSafe Jev for four decisions: model-tier router, runbook context picker, tool-call gate (allow, checkpoint, ask, block) and report verifier. Tested on a Postgres store with a Neon branch per run. Includes the benchmark, a dashboard and results.",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "awesome-jev-security",
+    "title": "awesome-jev-security",
+    "authors": "Sarim-MBZUAI",
+    "date": "2026-11-22",
+    "venue": "GitHub",
+    "category": "reliability",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Sarim-MBZUAI/awesome-jev-security"
+    },
+    "repo": "Sarim-MBZUAI/awesome-jev-security",
+    "summary": "Curated list of papers on the security, robustness and safety of Jev and System One models. Sections cover attacks and adversarial robustness, privacy, Jev as a safety detector, security applications and reliability. Early entries include VisualJevBench, S1-Evo, JevBreak and FlipJev.",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "loadout",
+    "title": "loadout",
+    "authors": "erik-hedstrom",
+    "date": "2026-11-15",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/erik-hedstrom/loadout"
+    },
+    "repo": "erik-hedstrom/loadout",
+    "summary": "Uses Jev to pick skills, MCP servers and a model tier for each coding-agent session from a large library. Benchmarks report that 50 installed skills added 8,049 input tokens per Claude Code request, and routing costs about $0.001 per decision. Tier-choice quality is not evaluated.",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "llm-model-router",
+    "title": "llm-model-router",
+    "authors": "dmoonat",
+    "date": "2026-11-12",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/dmoonat/llm-model-router"
+    },
+    "repo": "dmoonat/llm-model-router",
+    "summary": "Google ADK plugins that route each request between gemini-3.1-flash-lite and gemini-3.1-pro-preview with zero output tokens, using local Laya (about 103ms) or hosted gemini-decision-1 (about 607ms). Includes a 5-arm multi-agent evaluation suite and report.",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "dm-bench-systemone",
+    "title": "systemone (dm-bench)",
+    "authors": "Abhinand20",
+    "date": "2026-11-15",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Abhinand20/systemone"
+    },
+    "repo": "Abhinand20/systemone",
+    "summary": "Benchmark comparing typed decision models (jev-1.14.0, gemini-decision-1) with generative gemini-4-hydrogen on tic-tac-toe, Breakout and ViZDoom across pixel, text and hybrid inputs. Includes a seat-balanced head-to-head arena, cost caps, analysis and a trace viewer. No results reported in the README.",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "typed-decision-models",
+    "title": "typed-decision-models",
+    "authors": "AdityaThakare72",
+    "date": "2026-11-15",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AdityaThakare72/typed-decision-models"
+    },
+    "repo": "AdityaThakare72/typed-decision-models",
+    "summary": "Benchmark on 450 synthetic support tickets comparing Laya (zero-shot base, zero-shot typed-decisions, fine-tuned) with Random Forest, XGBoost and fine-tuned BERT on route, priority and human-needed outputs. Adds a LangGraph router comparing Laya, Gemini and a Laya-first hybrid for latency and cost.",
+    "added": "2026-11-27"
   }
 ]
