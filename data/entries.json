@@ -3763,5 +3763,71 @@
     "repo": "lmbgithub/ai-resume-screening-system-one-kev",
     "summary": "Compares Kev System One models (0.8B, 4B, 9B), which score fixed answer options in one forward pass, with a gemma4:e2b Ollama LLM judge for resume-requirement screening. Uses 64 hand-labelled decisions on an Apple M1 Max. Kev-4B batch reaches 0.797 accuracy against 0.828 baseline, at 0.9 s per CV against 29 s. Non-inferiority at a 5-point margin is inconclusive.",
     "added": "2026-11-27"
+  },
+  {
+    "id": "agent-decide",
+    "title": "STAIxBWLB/agent-decide",
+    "authors": "STAIxBWLB",
+    "org": "STAIxBWLB",
+    "date": "2026-11-08",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/STAIxBWLB/agent-decide"
+    },
+    "repo": "STAIxBWLB/agent-decide",
+    "summary": "Decision layer (adec) for agents that returns typed choices over System One decision models. Reports probabilities, a top-1 minus top-2 margin and calibrated abstention with closed reasons, and keeps a content-free shadow log. Supports model routing behind policy files, and a logits provider that turns an OpenAI-compatible model into a decider. Has a CLI, loopback server and MCP server.",
+    "added": "2026-11-28"
+  },
+  {
+    "id": "decisionsdotnet",
+    "title": "HillPhelmuth/DecisionsDotNet",
+    "authors": "HillPhelmuth",
+    "date": "2026-10-05",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/HillPhelmuth/DecisionsDotNet"
+    },
+    "repo": "HillPhelmuth/DecisionsDotNet",
+    "summary": "Type-safe .NET 10 SDK for LLM decision models. Asks yes/no, choice, score and bounding-box questions and returns calibrated probabilities as typed answers. Works with TypeSafe Jev, OpenRouter, OpenAI, Microsoft Foundry and Azure OpenAI. Add-on packages cover caching, test fakes and Microsoft.Extensions.AI tool, guardrail and workflow-routing integration.",
+    "added": "2026-11-28"
+  },
+  {
+    "id": "mirsad",
+    "title": "aosus/mirsad",
+    "authors": "aosus",
+    "org": "aosus",
+    "date": "2026-11-25",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/aosus/mirsad"
+    },
+    "repo": "aosus/mirsad",
+    "summary": "Rust spam-moderation bot for Matrix rooms. Asks a decision model through the OpenRouter Decisions API whether each message from an untrusted sender is spam. Code thresholds the returned probabilities (spam at or above 0.9 enforces). Spam policy is defined in a JSON questions file. Newcomers can be banned; established members are protected.",
+    "added": "2026-11-28"
+  },
+  {
+    "id": "subq-agent-kit",
+    "title": "beauwilliams/subq-agent-kit",
+    "authors": "beauwilliams",
+    "date": "2026-11-27",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/beauwilliams/subq-agent-kit"
+    },
+    "repo": "beauwilliams/subq-agent-kit",
+    "summary": "Tooling that lets coding-agent harnesses (Claude Code, Codex) ask a decision model about the session. Includes a stop check on whether a turn is really done, run in shadow mode by default. Output trimming and a shell-command risk gate were replayed over recorded sessions and parked; trimming did no better than keeping first and last lines.",
+    "added": "2026-11-28"
   }
 ]
