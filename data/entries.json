@@ -3747,5 +3747,21 @@
     "repo": "AdityaThakare72/typed-decision-models",
     "summary": "Benchmark on 450 synthetic support tickets comparing Laya (zero-shot base, zero-shot typed-decisions, fine-tuned) with Random Forest, XGBoost and fine-tuned BERT on route, priority and human-needed outputs. Adds a LangGraph router comparing Laya, Gemini and a Laya-first hybrid for latency and cost.",
     "added": "2026-11-27"
+  },
+  {
+    "id": "ai-resume-screening-system-one-kev",
+    "title": "lmbgithub/ai-resume-screening-system-one-kev",
+    "authors": "lmbgithub",
+    "date": "2026-11-27",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/lmbgithub/ai-resume-screening-system-one-kev"
+    },
+    "repo": "lmbgithub/ai-resume-screening-system-one-kev",
+    "summary": "Compares Kev System One models (0.8B, 4B, 9B), which score fixed answer options in one forward pass, with a gemma4:e2b Ollama LLM judge for resume-requirement screening. Uses 64 hand-labelled decisions on an Apple M1 Max. Kev-4B batch reaches 0.797 accuracy against 0.828 baseline, at 0.9 s per CV against 29 s. Non-inferiority at a 5-point margin is inconclusive.",
+    "added": "2026-11-27"
   }
 ]
