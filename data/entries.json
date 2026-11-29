@@ -3845,5 +3845,35 @@
     "repo": "gabrielrojasnyc/banking-intent-router",
     "summary": "Demo that routes a typed query to one of 210 agents with a single decision model call (Jev, TypeSafe AI, via Vercel AI Gateway). On 300 queries, 1,500 live calls: 97.3% routing accuracy, p50 latency 204 ms. On 50 queries, Jev scored 96% top-pick accuracy against 94% for Claude Haiku 5.5 with tools. p50 latency was 210 ms against 701 ms.",
     "added": "2026-11-28"
+  },
+  {
+    "id": "autofold",
+    "title": "webfold-ai/autofold",
+    "authors": "webfold-ai",
+    "date": "2026-07-23",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/webfold-ai/autofold"
+    },
+    "repo": "webfold-ai/autofold",
+    "summary": "Rust library that distills an agent or LLM's routing, classification and extraction behavior into a gradient-boosted-tree decision model. A split-conformal admission guard decides per input whether the distilled model may answer. It also has a determinism census, a ratchet and a contract gate. Preview build; the README says it does not reproduce the source paper's claims.",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "blindfolded-controller-dmgt",
+    "title": "The Blindfolded Controller: Decision Model-Guided Training for Reinforcement Learning",
+    "date": "2026-11-10",
+    "venue": "Preprint",
+    "category": "teacher",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.07934"
+    },
+    "summary": "Presents Decision Model-Guided Training (DMGT). Decision models given an environment and task description perform well on sparse-reward tasks but do not learn from reward. RL agents learn from reward but explore slowly. DMGT uses decision models to guide RL training in sparse-reward settings.",
+    "added": "2026-11-29"
   }
 ]
