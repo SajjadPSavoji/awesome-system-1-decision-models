@@ -3829,5 +3829,21 @@
     "repo": "beauwilliams/subq-agent-kit",
     "summary": "Tooling that lets coding-agent harnesses (Claude Code, Codex) ask a decision model about the session. Includes a stop check on whether a turn is really done, run in shadow mode by default. Output trimming and a shell-command risk gate were replayed over recorded sessions and parked; trimming did no better than keeping first and last lines.",
     "added": "2026-11-28"
+  },
+  {
+    "id": "banking-intent-router",
+    "title": "banking-intent-router",
+    "authors": "gabrielrojasnyc",
+    "date": "2026-11-28",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/gabrielrojasnyc/banking-intent-router"
+    },
+    "repo": "gabrielrojasnyc/banking-intent-router",
+    "summary": "Demo that routes a typed query to one of 210 agents with a single decision model call (Jev, TypeSafe AI, via Vercel AI Gateway). On 300 queries, 1,500 live calls: 97.3% routing accuracy, p50 latency 204 ms. On 50 queries, Jev scored 96% top-pick accuracy against 94% for Claude Haiku 5.5 with tools. p50 latency was 210 ms against 701 ms.",
+    "added": "2026-11-28"
   }
 ]
