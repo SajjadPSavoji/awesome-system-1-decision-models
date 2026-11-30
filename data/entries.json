@@ -4021,5 +4021,37 @@
     "repo": "izam-mohammed/decisionsmith",
     "summary": "Python library that starts with an LLM teacher, logs its typed decisions from Pydantic schemas, calibrates and fine-tunes a System One student (Jev, Laya) on them, and moves fields to the student by confidence threshold and audit. README cites Laya benchmarks of 0.36 accuracy before fine-tuning and 0.77 after.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "som-vs-llm-article",
+    "title": "System One Models vs LLMs",
+    "authors": "opellius-ai",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/opellius-ai/som-vs-llm-article"
+    },
+    "repo": "opellius-ai/som-vs-llm-article",
+    "summary": "Resources for a four-part article series benchmarking System One decision models, general LLMs and specialized safety models as the entry-point gate of an AI system. Covers safety (MLCommons hazards) and security (OWASP LLM risks) labels, with result charts, model result cards and per-wording taxonomies.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "system1-network-anomaly-testbed",
+    "title": "Application of System One Models for Zero-Shot Network Anomaly Detection",
+    "authors": "hollosigergely",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/hollosigergely/system1-paper-testbed"
+    },
+    "repo": "hollosigergely/system1-paper-testbed",
+    "summary": "Testbed code for a paper on System One models for zero-shot network anomaly detection. An emulated Abilene backbone replays real traffic matrices with injected labelled faults. Telemetry becomes textual states sent to pplx-decider-v1.3, pplx-decider-flash-v1.3 and Jev. Answers are scored against ground truth at matched false-alarm rate.",
+    "added": "2026-11-30"
   }
 ]
