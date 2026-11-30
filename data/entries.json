@@ -3877,5 +3877,149 @@
     },
     "summary": "Presents Decision Model-Guided Training (DMGT). Decision models given an environment and task description perform well on sparse-reward tasks but do not learn from reward. RL agents learn from reward but explore slowly. DMGT uses decision models to guide RL training in sparse-reward settings.",
     "added": "2026-11-29"
+  },
+  {
+    "id": "jevidence-evidence-for-system-one-model-decisions",
+    "title": "Jevidence: Evidence for System One Model Decisions",
+    "authors": "Andrew Cheng, Jonathan Geuter, David Alvarez-Melis, Adityanarayanan Radhakrishnan",
+    "date": "2026-11-26",
+    "venue": "Preprint",
+    "category": "reliability",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36493"
+    },
+    "summary": "Trains a linear probe on attention features to predict leave-one-out attribution scores, giving evidence for System One outputs in one forward pass with 2-7% latency overhead. On Gemma-family System One models and seven datasets, it outperforms nine baselines at recovering human-annotated evidence and is nearly two orders of magnitude faster than the second best.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "jams-judge-gated-agentic-middleware-search",
+    "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+    "authors": "Hu Tu, Zhen Zhao, Linjian Meng, Yuqi Fang",
+    "org": "Nanjing University; Shanghai AI Laboratory",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37474"
+    },
+    "summary": "A coding agent proposes and refines decision procedures for training-free decision models, and an independent judge admits only candidates that rely on the model. One procedure found on one model transfers to five open models and six unseen tasks, raising average score from 51.9% (LLM2Jev) to 60.0% while running 5.3 times faster.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "lightdecision-1",
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "authors": "LightDecision-1 Team, Junhao Shen, Mingqi Gao, Zishan Xu, et al.",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37375",
+      "code": "https://github.com/LightDecision/lightdecision-1",
+      "project": "https://lightdecision.github.io/"
+    },
+    "repo": "LightDecision/lightdecision-1",
+    "summary": "4B and 27B multimodal System-1 decision models output a probability distribution over a variable set of natural-language options in one forward pass, using per-option branches, a permutation-equivariant attention head, SFT and RL. The 27B model reaches 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "delegate-or-pay-llm-agents-navigating-knowledge-graphs-with-decision-models",
+    "title": "Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models",
+    "authors": "Riccardo Terrenzi",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37204"
+    },
+    "summary": "In agentic knowledge graph QA, an LLM navigator plans the search while a decision model behind the tools chooses relations and judges rows. On four Freebase benchmarks the agent performs comparably to Search-on-Graph, the strongest training-free agent, while its LLM reads 4 to 6 times fewer tokens.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "strands-decider-microvms",
+    "title": "Poobalan1210/strands-decider-microvms",
+    "authors": "Poobalan1210",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Poobalan1210/strands-decider-microvms"
+    },
+    "repo": "Poobalan1210/strands-decider-microvms",
+    "summary": "Shared strands-decider-2B decision model served on AWS Lambda MicroVMs behind a router Lambda, with typed questions and calibrated answers. Reports before/after fixes: bf16 weights cut memory from 8.7 to 4.0 GB and p50 from 7.7 to 3.7 s; per-key limit cut a quiet key's p50 from 5.0-5.3 s to 1.4 s.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "ajan-dunyasi",
+    "title": "erenciracioglu-dotcom/ajan-dunyasi",
+    "authors": "erenciracioglu-dotcom",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/erenciracioglu-dotcom/ajan-dunyasi"
+    },
+    "repo": "erenciracioglu-dotcom/ajan-dunyasi",
+    "summary": "Grid-world where agents are played by the d1-2B decision model, which answers a typed multiple-choice question in one forward pass via llama.cpp /v1/systemone. Compares random, greedy, oracle, d1-2B (with notes and inheritance) and a 27B model over 1500-turn runs, 10 seeds for rule arms and 4 for LLM arms; d1-2B without memory averages population 21.0 ± 3.0.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "jev-chess",
+    "title": "DevItaliya22/jev-chess",
+    "authors": "DevItaliya22",
+    "date": "2026-11-14",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/DevItaliya22/jev-chess"
+    },
+    "repo": "DevItaliya22/jev-chess",
+    "summary": "Jev plays chess by answering one choice question whose options are all legal moves, with moves graded by Stockfish. Reports 12 straight losses to Stockfish, 0/6 at 1320 Elo and 0/6 at Skill Level 0. Compares games with and without a rules primer; 5 versus 2 games, too few to separate.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "hunch",
+    "title": "oneryalcin/hunch",
+    "authors": "oneryalcin",
+    "date": "2026-11-14",
+    "venue": "GitHub",
+    "category": "reliability",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/oneryalcin/hunch"
+    },
+    "repo": "oneryalcin/hunch",
+    "summary": "Declarative YAML specs for System One model judgments, with batch runs, cached answers, act/review probability bars, tests on reviewed cases, and a diff command that shows which answers a change would flip. Includes a bundled coding-agent command-guard example and Claude Code and Codex hooks.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "decisionsmith",
+    "title": "izam-mohammed/decisionsmith",
+    "authors": "izam-mohammed",
+    "date": "2026-11-30",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/izam-mohammed/decisionsmith"
+    },
+    "repo": "izam-mohammed/decisionsmith",
+    "summary": "Python library that starts with an LLM teacher, logs its typed decisions from Pydantic schemas, calibrates and fine-tunes a System One student (Jev, Laya) on them, and moves fields to the student by confidence threshold and audit. README cites Laya benchmarks of 0.36 accuracy before fine-tuning and 0.77 after.",
+    "added": "2026-11-30"
   }
 ]
