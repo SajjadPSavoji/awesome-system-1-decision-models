@@ -4053,5 +4053,22 @@
     "repo": "hollosigergely/system1-paper-testbed",
     "summary": "Testbed code for a paper on System One models for zero-shot network anomaly detection. An emulated Abilene backbone replays real traffic matrices with injected labelled faults. Telemetry becomes textual states sent to pplx-decider-v1.3, pplx-decider-flash-v1.3 and Jev. Answers are scored against ground truth at matched false-alarm rate.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "understudy",
+    "title": "Endgame-Labs/understudy",
+    "authors": "Endgame-Labs",
+    "org": "Endgame-Labs",
+    "date": "2026-11-02",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Endgame-Labs/understudy"
+    },
+    "repo": "Endgame-Labs/understudy",
+    "summary": "CPU-only drop-in proxy for System One models (Jev, Rune, Clef). It forwards requests to the lead model and trains small CPU 'understudents' on the answers. Eleven designs compete per question type. A student that reaches near-parity with the lead graduates and answers itself. Sampled audits against the lead demote students that slip.",
+    "added": "2026-11-30"
   }
 ]
