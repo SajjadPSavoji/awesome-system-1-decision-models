@@ -4164,5 +4164,21 @@
     },
     "summary": "Reads a VLM's next-digit probabilities for coordinates as a pointing decision model in one pass, with a yes/no self-check. Across twelve VLMs up to 4B parameters, it is 1.9 to 4.4 pp more accurate than the same VLM fine-tuned to write its point. Tested in a drone simulator on a Raspberry Pi 5 and on web tasks.",
     "added": "2026-12-01"
+  },
+  {
+    "id": "decision-model-verifier",
+    "title": "Decision Models as Verifiers for Web Agents",
+    "authors": "shankar-soma",
+    "date": "2026-10-10",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/shankar-soma/decision-model-verifier"
+    },
+    "repo": "shankar-soma/decision-model-verifier",
+    "summary": "Uses a decision model (Jev) to judge whether web agent runs succeeded and had side effects, from short run records. Evaluated on the AgentRewardBench test split (1,106 runs). Success F1 is 73.2 with about 3,400 input tokens per run. A Qwen judge on raw input scores 73.4 with about 11,100 tokens.",
+    "added": "2026-12-01"
   }
 ]
