@@ -4180,5 +4180,129 @@
     "repo": "shankar-soma/decision-model-verifier",
     "summary": "Uses a decision model (Jev) to judge whether web agent runs succeeded and had side effects, from short run records. Evaluated on the AgentRewardBench test split (1,106 runs). Success F1 is 73.2 with about 3,400 input tokens per run. A Qwen judge on raw input scores 73.4 with about 11,100 tokens.",
     "added": "2026-12-01"
+  },
+  {
+    "id": "architectural-post-training-apt",
+    "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
+    "authors": "BoHao Chen",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02014"
+    },
+    "summary": "Proposes Architectural Post-Training: freeze a pretrained backbone and train only inserted modules. One case attaches a decision head to a long-context reasoning model so it emits probabilities over a small action set in one step, using tacit self-distillation. Another loops a frozen middle core for latent computation. Specifies evaluation on a public leaderboard and SWE-bench Verified (wall-clock and tokens). Includes a reference implementation.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "mobsys1-bench",
+    "title": "MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction",
+    "authors": "Ciro Beneduce, Bruno Lepri, Massimiliano Luca",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01275"
+    },
+    "summary": "54,177 next-location decisions built from Foursquare (New York, Tokyo) and YJMob100K, each with K retrieved places plus an unseen-place option. Evaluates 17 decision models zero-shot against seven heuristics. With K=20 the best models rank the true place first in 42.9% (Semantic) and 63.1% (Geo) of decisions. A threshold transferred from New York to Tokyo raises top-1 by 9.0-24.4 points.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "jev-style-vs-llm-judges-data-selection",
+    "title": "Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection",
+    "authors": "Lovedeep Gondara, Jekaterina Novikova, Sagarika Suresh, Jack Ji, et al.",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01182"
+    },
+    "summary": "Compares hosted Jev, four open Jev-style models, their backbone LLMs (as option readouts and as generative judges) and a large LLM judge on data selection with HelpSteer2 and MultiPref, against annotator agreement. Every scorer overstates the quality of its top-quarter selection. Platt scaling on 100 items brings every scorer's mean selection calibration error below 0.05. Open 4-12B backbone readouts select as well as hosted Jev.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "confident-not-calibrated-triage-audit",
+    "title": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
+    "authors": "Nikhilesh Narkhede",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "reliability",
+    "kind": "paper",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00235",
+      "code": "https://github.com/nikhileshnarkhede/TrustGate"
+    },
+    "repo": "nikhileshnarkhede/TrustGate",
+    "summary": "Audits the confidence of the open decision model Laya on CLINC150, Banking77 and MASSIVE (11 languages), compared with Qwen3-8B. Only 28% of items keep their answer across 11 option orderings. Accuracy falls from 79% to 46% between 20 and 40 options, and Khmer reaches 17% accuracy at 69% confidence. A cascade from Laya to the LLM saves 11-49% of LLM compute.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "instinct-reranker",
+    "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+    "authors": "Siqiao Xue, Zexian Zhang, Ning Hu",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "model",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00868"
+    },
+    "summary": "Releases 0.8B, 2B and 4B rerankers that judge each candidate under a task instruction and return P(yes) in one forward pass. Training uses supervised learning, then RL on decisions, with an anchored objective that keeps score levels stable. The 4B model matches or outperforms frontier decision models on answer triggering, budget constraints and retrieval decisions, while matching open rerankers on ranking.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "world-decision-model",
+    "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+    "authors": "Bo Shen, Junjie Zhang, Peijie Gao, Yongjie Zeng, et al.",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00802"
+    },
+    "summary": "An actor-independent monitor for coding and computer-use agents. It keeps a Decision-Sufficient State, predicts action effects through parallel typed decision queries, and judges risk in one behavioral-decision call. WDM-4B and WDM-27B are trained on agent trajectories. Across four archived-trajectory benchmarks, WDM-27B reaches 91.03% AUROC and 73.81% TPR at FPR ≤ 5%.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "openstreetdrive",
+    "title": "BrendanH18/OpenStreetDrive",
+    "authors": "BrendanH18",
+    "date": "2026-09-18",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/BrendanH18/OpenStreetDrive"
+    },
+    "repo": "BrendanH18/OpenStreetDrive",
+    "summary": "Open-source 3D browser driving simulator and benchmark built on OpenStreetMap, covering twelve neighbourhoods in eleven Canadian cities. A rules baseline, decision models such as Jev, chat LLMs and custom agents choose among screened candidate manoeuvres with the same observations, controller and emergency brake. Includes sixty challenges, guarded and open tracks, a leaderboard and replays.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "jev-agent-workflows",
+    "title": "Is Jev a General-Purpose Decision Model for Agent Workflows?",
+    "authors": "Zheng Wu, Yijie Lu, Zehao Deng, Chenhao Xue, et al.",
+    "date": "2026-10-28",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Wuzheng02/Jev-Agent-Workflows"
+    },
+    "repo": "Wuzheng02/Jev-Agent-Workflows",
+    "summary": "Evaluates Jev as a System 1 decision node across six agent-workflow decisions: GUI actions, skill selection, search-or-answer, dialogue, molecular property screening and the first embodied action. Evidence is prepared by reasoning and tools, then Jev answers a typed question. Jev picks the right skill from 88 candidates with 85.17% accuracy in 0.91 s, and reaches 55.4% on robot first actions.",
+    "added": "2026-12-02"
   }
 ]
