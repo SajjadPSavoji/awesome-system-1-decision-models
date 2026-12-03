@@ -4320,5 +4320,55 @@
     },
     "summary": "Agentic robot framework that keeps the LLM out of the control loop. A fast decision model drives background reflexes, and an OS-style interrupt hierarchy halts, resumes, preempts or redirects the robot. An MLLM planner builds semi-formal task graphs and is consulted only when needed. Demonstrated with the Razmo sensor head on a Unitree G1 humanoid.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "optio-audio-jev",
+    "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+    "authors": "Sergio Burdisso, Hasindri Watawana, Diego A. Moreno-Galván, Shashi Kumar et al.",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "speech-audio",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04027"
+    },
+    "summary": "Optio adds an [OPT] token after each option and scores options by matching each token's state to the decision state, so one readout serves all decision types. Tested on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B after training on at most 13 options: 86-90% on 50-option ESC-50 vs 22-24% for the Jev head, and 73-81% with 219 options. Code, models and server released.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "system-one-models-serving",
+    "title": "asafb2k/system_one_models_serving",
+    "authors": "asafb2k",
+    "date": "2026-11-24",
+    "venue": "GitHub",
+    "category": "state-forking",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/asafb2k/system_one_models_serving"
+    },
+    "repo": "asafb2k/system_one_models_serving",
+    "summary": "Benchmarks inference speed-ups for the elephant-1 9B decision model on one RTX 4090. It measures latency and the shift in answer probabilities against a reference engine. Engine fixes and fork-budget tuning give 1.1-2.2× speed-up and use 3.8 GiB less, with answers within noise. CUDA graphs and FP8 gave no valid speed-up. It also runs bison-1 (31B) on the same 24 GB card.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "jev-survey",
+    "title": "A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models",
+    "authors": "Evan Chen, Jiamu Zhang, Tianze Yang, Kelly Wan et al.",
+    "org": "Nokia",
+    "date": "2026-10",
+    "venue": "SIGKDD Explorations 2026",
+    "category": "foundations",
+    "kind": "paper",
+    "evidence": "peer",
+    "links": {
+      "paper": "https://evan-py-chen.github.io/jev-survey/jev-survey.pdf",
+      "project": "https://evan-py-chen.github.io/jev-survey/",
+      "code": "https://github.com/evan-py-chen/jev-survey"
+    },
+    "repo": "evan-py-chen/jev-survey",
+    "summary": "Surveys typed (Jev-style) decision models, tracing them to routing research, zero-shot classifiers, safety guards and label-probability readout. It analyses the cost of adapting to new models, new decisions and new deployment constraints. It reviews mixed evidence on cost, accuracy and calibration, and recommends baselines: label-probability readout on an open model and a cheap generative cascade.",
+    "added": "2026-12-03"
   }
 ]
