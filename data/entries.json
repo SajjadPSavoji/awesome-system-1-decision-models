@@ -4304,5 +4304,21 @@
     "repo": "Wuzheng02/Jev-Agent-Workflows",
     "summary": "Evaluates Jev as a System 1 decision node across six agent-workflow decisions: GUI actions, skill selection, search-or-answer, dialogue, molecular property screening and the first embodied action. Evidence is prepared by reasoning and tools, then Jev answers a typed question. Jev picks the right skill from 88 candidates with 85.17% accuracy in 0.91 s, and reaches 55.4% on robot first actions.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "resoar-responsive-self-organizing-agentic-robots",
+    "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+    "authors": "Jan Stiefel, Arthur Alleaume, Jonathan Allen, Qi Wu, et al.",
+    "org": "CSIRO Technology",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02952"
+    },
+    "summary": "Agentic robot framework that keeps the LLM out of the control loop. A fast decision model drives background reflexes, and an OS-style interrupt hierarchy halts, resumes, preempts or redirects the robot. An MLLM planner builds semi-formal task graphs and is consulted only when needed. Demonstrated with the Razmo sensor head on a Unitree G1 humanoid.",
+    "added": "2026-12-02"
   }
 ]
