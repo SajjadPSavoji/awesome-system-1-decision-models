@@ -4370,5 +4370,54 @@
     "repo": "evan-py-chen/jev-survey",
     "summary": "Surveys typed (Jev-style) decision models, tracing them to routing research, zero-shot classifiers, safety guards and label-probability readout. It analyses the cost of adapting to new models, new decisions and new deployment constraints. It reviews mixed evidence on cost, accuracy and calibration, and recommends baselines: label-probability readout on an open model and a cheap generative cascade.",
     "added": "2026-12-03"
+  },
+  {
+    "id": "adlib-agentic-motion-adaptation",
+    "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+    "authors": "Wontaek Kim, Daesol Cho, Jeongeun Park, Minjung Kim, et al.",
+    "org": "Georgia Institute of Technology",
+    "date": "2026-12-03",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05833",
+      "project": "https://dnjsxor999.github.io/Agentic-Motion-Adaptation/"
+    },
+    "summary": "Humanoid loco-manipulation system where a language agent picks a motion from a library and a fast non-generative vision-language decision model edits it to the scene, silently re-edits it as the scene changes, and asks for rethinking only when no fit remains. Succeeds in 80.7% of episodes on 15 simulated tasks versus at most 36.7% for two agentic policies.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "larp",
+    "title": "code-larp/larp",
+    "authors": "code-larp",
+    "date": "2026-10-20",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/code-larp/larp"
+    },
+    "repo": "code-larp/larp",
+    "summary": "Terminal coding agent written in Go with a decision layer. Small System One classifiers answer closed yes/no, multiple-choice or score questions with calibrated probabilities at each step, through hooks such as permission risk (read, edit, exec, external, destructive) and routing. Answers are acted on only when confident; the large model does the reasoning.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "driveone",
+    "title": "MSadegh-Eft/DriveOne",
+    "authors": "MSadegh-Eft",
+    "date": "2026-10-02",
+    "venue": "GitHub",
+    "category": "embodied-driving",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/MSadegh-Eft/DriveOne"
+    },
+    "repo": "MSadegh-Eft/DriveOne",
+    "summary": "Language-conditioned object ranking in driving scenes. Qwen3-VL-8B with LoRA scores each candidate by YES minus NO token logits over a seven-camera contact sheet. On a log-disjoint pilot of 100 groups per split, LoRA reaches 0.8283 test mAP versus 0.7183 zero-shot and 0.6125 for the best control, over two seeds.",
+    "added": "2026-12-04"
   }
 ]
