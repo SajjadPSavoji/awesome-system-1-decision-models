@@ -4435,5 +4435,21 @@
     "repo": "Barneyjm/decision-circuits",
     "summary": "Zero-dependency Python SDK that sends typed questions to a System One model and gets calibrated probabilities back. Code-defined gates (thresholds, AND/OR/NOT, argmax with a confidence floor, votes) abstain or escalate when uncertain. It ships tool-call guard and guardrail adapters for LangChain, the OpenAI Agents SDK and the Claude Agent SDK.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "decision-model-agent-speed",
+    "title": "netsatsawat/decision-model-agent-speed",
+    "authors": "netsatsawat",
+    "date": "2026-12-05",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/netsatsawat/decision-model-agent-speed"
+    },
+    "repo": "netsatsawat/decision-model-agent-speed",
+    "summary": "Tests whether OpenAI's Decisions API or a local Strands Decider, used to choose a coding agent's next step, speeds up the agent. Ran 240 runs over 6 arms and 2 tasks. Every run passed. A plain if-statement rule beat both. In representative checkout runs, the rule finished in 8.1 s and the local decider queried before every step in 15.5 s.",
+    "added": "2026-12-05"
   }
 ]
