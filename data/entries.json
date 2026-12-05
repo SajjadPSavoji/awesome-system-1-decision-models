@@ -4419,5 +4419,21 @@
     "repo": "MSadegh-Eft/DriveOne",
     "summary": "Language-conditioned object ranking in driving scenes. Qwen3-VL-8B with LoRA scores each candidate by YES minus NO token logits over a seven-camera contact sheet. On a log-disjoint pilot of 100 groups per split, LoRA reaches 0.8283 test mAP versus 0.7183 zero-shot and 0.6125 for the best control, over two seeds.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "decision-circuits",
+    "title": "Barneyjm/decision-circuits",
+    "authors": "Barneyjm",
+    "date": "2026-09-19",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Barneyjm/decision-circuits"
+    },
+    "repo": "Barneyjm/decision-circuits",
+    "summary": "Zero-dependency Python SDK that sends typed questions to a System One model and gets calibrated probabilities back. Code-defined gates (thresholds, AND/OR/NOT, argmax with a confidence floor, votes) abstain or escalate when uncertain. It ships tool-call guard and guardrail adapters for LangChain, the OpenAI Agents SDK and the Claude Agent SDK.",
+    "added": "2026-12-04"
   }
 ]
