@@ -4451,5 +4451,54 @@
     "repo": "netsatsawat/decision-model-agent-speed",
     "summary": "Tests whether OpenAI's Decisions API or a local Strands Decider, used to choose a coding agent's next step, speeds up the agent. Ran 240 runs over 6 arms and 2 tasks. Every run passed. A plain if-statement rule beat both. In representative checkout runs, the rule finished in 8.1 s and the local decider queried before every step in 15.5 s.",
     "added": "2026-12-05"
+  },
+  {
+    "id": "decision-model-routing",
+    "title": "netsatsawat/decision-model-routing",
+    "authors": "netsatsawat",
+    "date": "2026-12-05",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/netsatsawat/decision-model-routing",
+      "post": "https://medium.com/p/4f350496b56e"
+    },
+    "repo": "netsatsawat/decision-model-routing",
+    "summary": "Routes 1,000 CLINC150-derived requests to 10 agents (plus a none option) with OpenAI's Decisions API, LLM triage agents and an embedding lookup. On requests that fit an agent, the gpt-6.2-sol triage agent found the right one 99% of the time against 96%. On requests that fit no agent, the decision model said none 83% of the time and the Sol triage agent 70%.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "awesome-system-one-models-pozapas",
+    "title": "Awesome System One Models",
+    "authors": "pozapas",
+    "date": "2026-11-02",
+    "venue": "GitHub",
+    "category": "foundations",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/pozapas/awesome-system-one-models"
+    },
+    "repo": "pozapas/awesome-system-one-models",
+    "summary": "Curated, evidence-graded list of System One models (typed probabilistic decision models), maintained alongside a survey and the companion benchmark arXiv:2610.00346. Covers genealogy, open and hosted models, datasets, tooling, graded evidence, a failure atlas and design patterns.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "screenshot-gatekeeper",
+    "title": "Screenshot gatekeeper",
+    "authors": "nankris",
+    "date": "2026-12-06",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nankris/screenshot-gatekeeper"
+    },
+    "repo": "nankris/screenshot-gatekeeper",
+    "summary": "Tests whether vision models can choose ACT, VERIFY, ESCALATE or REJECT for a computer-use agent's next click, on 320 synthetic screenshots from 20 page families. Accuracy: d1 75.3% (unsafe ACT 32.9%), d1-omni 32.2%, qwen3-vl-2b 65.0% on 157 cases, SigLIP2 zero-shot baseline 59.1%.",
+    "added": "2026-12-06"
   }
 ]
