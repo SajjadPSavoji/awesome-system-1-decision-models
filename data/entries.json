@@ -4500,5 +4500,36 @@
     "repo": "nankris/screenshot-gatekeeper",
     "summary": "Tests whether vision models can choose ACT, VERIFY, ESCALATE or REJECT for a computer-use agent's next click, on 320 synthetic screenshots from 20 page families. Accuracy: d1 75.3% (unsafe ACT 32.9%), d1-omni 32.2%, qwen3-vl-2b 65.0% on 157 cases, SigLIP2 zero-shot baseline 59.1%.",
     "added": "2026-12-06"
+  },
+  {
+    "id": "finjev",
+    "title": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+    "authors": "Yaodong Yang, Hongyao Tang, Yi Ma, Xingyu Fan, et al.",
+    "date": "2026-12-04",
+    "venue": "Preprint",
+    "category": "models-methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07148"
+    },
+    "summary": "Fine-tunes Clef-Flash (9B) to return event probabilities as financial risk scores, evaluated on JevFinBench (39,914 test cases, 31 tasks). Reports macro ROC-AUC rising from 0.6449 to 0.7805, and macro recall at a 10% review budget from 22.5% to 38.5%, relative to Clef-Flash.",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "slopgap",
+    "title": "SLOPGAP",
+    "authors": "OptikToolsGit",
+    "date": "2026-12-01",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/OptikToolsGit/SLOPGAP"
+    },
+    "repo": "OptikToolsGit/SLOPGAP",
+    "summary": "Agent monitor that reads thinking, chat and tool calls, runs 225 checks per turn with TypeSafe Jev or local decision models, flags drift to a monitor chat, and can nudge, kill or log. Tested mainly on the Claude Code desktop app.",
+    "added": "2026-12-07"
   }
 ]
