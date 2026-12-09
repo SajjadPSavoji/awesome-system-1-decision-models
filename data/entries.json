@@ -4612,5 +4612,67 @@
     "repo": "IBM/prompt2adapter",
     "summary": "Turns a task description and few examples into LoRA adapters, with three open-weight teachers labeling data. On toxic comments, adapters from four examples without review come within 1.5 to 2.5 points of a reasoning student, using 2 output tokens against 543.",
     "added": "2026-12-08"
+  },
+  {
+    "id": "tool-prune",
+    "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+    "authors": "Hemanth HM",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12523"
+    },
+    "summary": "Open-source library for tool selection and schema pruning with three tiers: offline quantized retriever, on-device decision models, and a cloud System One model (Jev) with calibrated probabilities. Confidence-gated dispatch bypasses the LLM above tau = 0.85. On a 60-tool benchmark, pruning lifts Gemma 3 1B from 15.2% to 96.2%.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "decidergraph",
+    "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+    "authors": "Hannah Sansford, Peter A. Devine, Nick Ryan, Ben Sirb, et al.",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12067"
+    },
+    "summary": "Framework that executes a procedural graph with a small decision model acting as a classifier over the options each node allows. On two benchmarks, generative LLM baselines incur 9-170 times the inference cost per correct answer of DeciderGraph with the 9B Elephant-1. LoRA adaptation or selective escalation to a reasoning model can raise accuracy.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "where-the-tokens-go",
+    "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+    "authors": "Hakan Torun, Ali Yılmaz",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11850"
+    },
+    "summary": "Cost study of the puq code terminal coding agent over 504 test-graded sessions. A small decision model picks tools, search results, effort and model. With its router choosing Sonnet, puq code finished a real-world benchmark for 65% less than Claude Code on Opus; all decisions together cost under 0.1% of a session.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "tunsuy-system-one",
+    "title": "tunsuy/system-one",
+    "authors": "tunsuy",
+    "date": "2026-12-09",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tunsuy/system-one",
+      "model": "https://huggingface.co/tsmarshal/System-One-0.8B-v2.2"
+    },
+    "repo": "tunsuy/system-one",
+    "summary": "0.8B decision model for agent loops on Qwen3.5-0.8B-Base: tool selection, routing, calibrated candidate scoring. Trains per-candidate branches, infers with shared-prefix forking, reads layer 16 of 24. Reports Decision Index 0.3 public index 21.27 on a locally rebuilt suite (not official), in-domain ECE 0.027, median latency ~54ms.",
+    "added": "2026-12-09"
   }
 ]

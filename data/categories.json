@@ -12,6 +12,10 @@
       {
         "id": "hybrid-fast-slow",
         "title": "Hybrid Fast/Slow Decision Making"
+      },
+      {
+        "id": "explainability",
+        "title": "Explainability & Evidence"
       }
     ]
   },
