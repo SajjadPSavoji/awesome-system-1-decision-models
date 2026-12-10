@@ -84,6 +84,12 @@
     "blurb": "System One decision models for robots and autonomous driving scenes."
   },
   {
+    "id": "wireless-rf",
+    "title": "Wireless & Radio Frequency",
+    "emoji": "🧪",
+    "blurb": "System One decision models for radio-frequency perception and AI-native wireless networks."
+  },
+  {
     "id": "foundations",
     "title": "Foundations and Related Fields",
     "emoji": "📚",

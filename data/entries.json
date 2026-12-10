@@ -4674,5 +4674,53 @@
     "repo": "tunsuy/system-one",
     "summary": "0.8B decision model for agent loops on Qwen3.5-0.8B-Base: tool selection, routing, calibrated candidate scoring. Trains per-candidate branches, infers with shared-prefix forking, reads layer 16 of 24. Reports Decision Index 0.3 public index 21.27 on a locally rebuilt suite (not official), in-domain ECE 0.027, median latency ~54ms.",
     "added": "2026-12-09"
+  },
+  {
+    "id": "rfgpt-s1",
+    "title": "RFGPT-S1: Toward System-One Radio-Frequency Language Models",
+    "authors": "Hang Zou, Hao Zhang, Anis Bara, Brahim Mefgouda et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "wireless-rf",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14949"
+    },
+    "summary": "Replaces token-by-token answer generation in an RF language model with one shared head that gives a distribution over permitted answers. Two-stage conversion: backbone fine-tuning, then fitting the head on unseen observations for calibration. 9 to 14 times faster than autoregressive generation on an H200 and up to 31 times faster than RF-GPT, matching generation accuracy on 14 tasks.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "jevpts",
+    "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+    "authors": "Yuheng Lu, Zeming Liu, Zeyang Lei, Yunhong Wang et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15110"
+    },
+    "summary": "Training-free prefill-time scaling: the model rereads decision-relevant input fields without generating tokens, then gives one readout. This improves 29 of 32 evaluation scores over the native layout. JevPTS-Adaptation uses mixed-budget training and reaches 90.48% on JevBench. JevPTS-Gating improves token efficiency. Layerwise analyses study cross-copy evidence integration.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "wakesym",
+    "title": "WellDunDun/wakesym",
+    "authors": "WellDunDun",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/WellDunDun/wakesym",
+      "post": "https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/",
+      "model": "https://huggingface.co/WellDunDun/wakesym-4b-v1-4bit-mlx"
+    },
+    "repo": "WellDunDun/wakesym",
+    "summary": "Splits a K-agent wake-routing turn into K symmetric focal-candidate queries, each giving one decision token (wake or stay quiet). Reports 0/616 order flips, against 42/616 for an order-augmented flat router. On K=3 real emails, WakeSym-Mini catches 17/32–20/32 at zero false wakes, against 12/32 for 594B Inkling-2-Small.",
+    "added": "2026-12-10"
   }
 ]
