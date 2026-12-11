@@ -4753,5 +4753,21 @@
     "repo": "machinepulse-ai/mp-lint",
     "summary": "Go code-quality gate for coding agents. Deterministic AST checks on newly added lines flag AI code slop, swallowed errors and layer leaks. An optional single-forward-pass System 1 decision model (e.g. karpo-decision, or OpenAI-compatible/Ollama endpoints) returns P(violation) per finding to filter ambiguous false positives before the System 2 agent fixes them.",
     "added": "2026-12-11"
+  },
+  {
+    "id": "obs-react",
+    "title": "Obs-ReAct: Environment Observing Agents with System-One Decision Models",
+    "authors": "redromnon",
+    "date": "2026-12-11",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/redromnon/Obs-ReAct"
+    },
+    "repo": "redromnon/Obs-ReAct",
+    "summary": "Adds an Observation Decision Gate to the ReAct loop. A System-One decision model scores each observation for unexpectedness, usefulness and plan-revision need, combined by geometric mean. Above a threshold, the agent gets a plan-revision message. Compared with ReAct and ReflAct baselines on AppWorld with solution injection.",
+    "added": "2026-12-11"
   }
 ]
