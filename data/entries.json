@@ -4786,5 +4786,69 @@
     "repo": "droidrun/mobilerun-agents",
     "summary": "Local agent runtime for Mobilerun that turns plain-language goals into actions on Android and iOS phones. It supports a fast decision model, a planner/executor, or macro replay with agent handoff. It can be used to run and compare agents on benchmarks. The README names Jev (TypeSafe) as a supported model.",
     "added": "2026-12-11"
+  },
+  {
+    "id": "arkui-sem",
+    "title": "LHCWN/arkui-sem",
+    "authors": "LHCWN",
+    "date": "2026-12-05",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/LHCWN/arkui-sem"
+    },
+    "repo": "LHCWN/arkui-sem",
+    "summary": "Semantic linter for ArkTS/ArkUI state and lifecycle bugs in coding agents. A fact extractor finds candidate bugs and a System One decision model judges each. Confident verdicts go back to the agent as findings, uncertain ones as questions. Ships as an opencode plugin and CLI. Prototype; benchmark is private.",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "dominion-academy-system-one-models",
+    "title": "Dominion-Academy/System-One-Models",
+    "authors": "Dominion Academy",
+    "date": "2026-11-21",
+    "venue": "GitHub",
+    "category": "foundations",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Dominion-Academy/System-One-Models"
+    },
+    "repo": "Dominion-Academy/System-One-Models",
+    "summary": "Code for a course on System One models (Jev, Kev, Laya) that answer with a choice and a probability. Covers Choice, Score and Noul questions, a support-ticket triage service, checking whether confidence can be trusted, setting thresholds, local models and production patterns.",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "kio-intent-router",
+    "title": "Mustafa-elsherif/kio-intent-router",
+    "authors": "Mustafa Elsherif",
+    "date": "2026-12-11",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Mustafa-elsherif/kio-intent-router"
+    },
+    "repo": "Mustafa-elsherif/kio-intent-router",
+    "summary": "Browser-local intent router for Agent KIO that sends messages to support, sales or manual review. Compares majority, TF-IDF logistic, signals logistic, hybrid logistic and hybrid MLP classifiers on 20 synthetic test messages; hybrid MLP reaches 95% accuracy and 0.950 test macro F1.",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "torenia",
+    "title": "tkhshtsh0917/torenia",
+    "authors": "tkhshtsh0917",
+    "date": "2026-12-06",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/tkhshtsh0917/torenia"
+    },
+    "repo": "tkhshtsh0917/torenia",
+    "summary": "Toolchain for a small Japanese decision model for search agents that returns the probability that retrieved evidence satisfies a question, so the agent can stop or keep searching. Covers synthetic data, Qwen3.5-4B LoRA training, GGUF export for llama.cpp, and threshold calibration. No trained model is published yet.",
+    "added": "2026-12-12"
   }
 ]
