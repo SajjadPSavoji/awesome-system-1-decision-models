@@ -1146,7 +1146,7 @@ Models that make structured, probabilistic choices among query-specified options
 - **[slavabars/decision-cascade](https://github.com/slavabars/decision-cascade)**  
   slavabars · *GitHub* · 2026-12-12 · `💻 code / results`  
   [[Code](https://github.com/slavabars/decision-cascade)] ![GitHub stars](https://img.shields.io/github/stars/slavabars/decision-cascade?style=social)  
-  Apache-2.0 local decision engine for typed Noul, Choice and Score decisions behind the `/v1/systemone` request shape, with a cheap→strong cascade, temperature calibration, ECE/Brier tooling, pre-trained head packs and an MCP server.
+  Open-source, self-hosted decision engine. Decision heads return typed, calibrated probabilistic answers (Noul yes/no, Choice, Score) without generating tokens. It has a cheap-to-strong model cascade, the /v1/systemone protocol, and a train, calibrate, evaluate, deploy loop. Apache-2.0.
 
 - **[Poobalan1210/strands-decider-microvms](https://github.com/Poobalan1210/strands-decider-microvms)**  
   Poobalan1210 · *GitHub* · 2026-11-30 · `💻 code / results`  
