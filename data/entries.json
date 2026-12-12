@@ -4850,5 +4850,21 @@
     "repo": "tkhshtsh0917/torenia",
     "summary": "Toolchain for a small Japanese decision model for search agents that returns the probability that retrieved evidence satisfies a question, so the agent can stop or keep searching. Covers synthetic data, Qwen3.5-4B LoRA training, GGUF export for llama.cpp, and threshold calibration. No trained model is published yet.",
     "added": "2026-12-12"
+  },
+  {
+    "id": "decision-cascade",
+    "title": "slavabars/decision-cascade",
+    "authors": "slavabars",
+    "date": "2026-12-12",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/slavabars/decision-cascade"
+    },
+    "repo": "slavabars/decision-cascade",
+    "summary": "Open-source, self-hosted decision engine. Decision heads return typed, calibrated probabilistic answers (Noul yes/no, Choice, Score) without generating tokens. It has a cheap-to-strong model cascade, the /v1/systemone protocol, and a train, calibrate, evaluate, deploy loop. Apache-2.0.",
+    "added": "2026-12-12"
   }
 ]
