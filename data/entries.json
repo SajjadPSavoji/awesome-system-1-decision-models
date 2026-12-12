@@ -4769,5 +4769,22 @@
     "repo": "redromnon/Obs-ReAct",
     "summary": "Adds an Observation Decision Gate to the ReAct loop. A System-One decision model scores each observation for unexpectedness, usefulness and plan-revision need, combined by geometric mean. Above a threshold, the agent gets a plan-revision message. Compared with ReAct and ReflAct baselines on AppWorld with solution injection.",
     "added": "2026-12-11"
+  },
+  {
+    "id": "droidrun-mobilerun-agents",
+    "title": "droidrun/mobilerun-agents",
+    "authors": "droidrun",
+    "org": "droidrun",
+    "date": "2026-09-17",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/droidrun/mobilerun-agents"
+    },
+    "repo": "droidrun/mobilerun-agents",
+    "summary": "Local agent runtime for Mobilerun that turns plain-language goals into actions on Android and iOS phones. It supports a fast decision model, a planner/executor, or macro replay with agent handoff. It can be used to run and compare agents on benchmarks. The README names Jev (TypeSafe) as a supported model.",
+    "added": "2026-12-11"
   }
 ]
