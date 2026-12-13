@@ -4866,5 +4866,55 @@
     "repo": "slavabars/decision-cascade",
     "summary": "Open-source, self-hosted decision engine. Decision heads return typed, calibrated probabilistic answers (Noul yes/no, Choice, Score) without generating tokens. It has a cheap-to-strong model cascade, the /v1/systemone protocol, and a train, calibrate, evaluate, deploy loop. Apache-2.0.",
     "added": "2026-12-12"
+  },
+  {
+    "id": "scientific-decision-eval",
+    "title": "Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences",
+    "authors": "bydeng01",
+    "date": "2026-09-24",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2609.24965",
+      "code": "https://github.com/bydeng01/scientific-decision-eval"
+    },
+    "repo": "bydeng01/scientific-decision-eval",
+    "summary": "Compares Jev with 11 other model configurations on 20 scientific decisions (Choices) across ten cases from published studies. Jev answered every Choice correctly in all five repetitions, with median latency 0.335 seconds and cost about $0.000060 per response. Three comparison models made seven wrong selections that kept the correct claim label.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "provon",
+    "title": "Provon: The decision layer for agents",
+    "authors": "provon",
+    "date": "2026-08-24",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/provon/provon"
+    },
+    "repo": "provon/provon",
+    "summary": "Open-source enforcement point between an agent and model providers, APIs and local tools. Evaluates each model call and tool action with rules, calibrated SystemOne-compatible decision models or any LLM, decides allow, deny or confirm, and records trace evidence as Findings.",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "vlx-decide-2",
+    "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+    "authors": "om-ai-lab",
+    "org": "om-ai-lab",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "model",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/om-ai-lab/VLX-Decide"
+    },
+    "repo": "om-ai-lab/VLX-Decide",
+    "summary": "System One decision model for multimodal agents. Given text, JSON, images or video, an instruction and a candidate set, it returns a calibrated probability distribution over candidates in one forward pass. Covers routing, safety and progress verification, GUI clicking, object grounding and video interval selection. 2B and 27B weights released.",
+    "added": "2026-12-13"
   }
 ]
