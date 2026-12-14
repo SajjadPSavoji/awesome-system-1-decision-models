@@ -4933,5 +4933,21 @@
     "repo": "snehalvartak/skill-verdict-bench",
     "summary": "Evaluation harness that sends agent SKILL.md text to a decision model (clef-flash via POST /v1/systemone) and compares OWASP AST10 checks with generic-question and regex baselines. On the structurally disjoint test set, combining five targeted answers by logistic regression improved AUROC by 0.128 over one generic question.",
     "added": "2026-12-13"
+  },
+  {
+    "id": "system-one-eval",
+    "title": "shaman-narayanasamy/system-one-eval",
+    "authors": "Narayanasamy S.",
+    "date": "2026-12-13",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/shaman-narayanasamy/system-one-eval"
+    },
+    "repo": "shaman-narayanasamy/system-one-eval",
+    "summary": "Code for a preprint benchmarking eight System One models, one hosted API and seven local open models, on yes/no questions over 13 datasets of regulated and sensitive text. Question wording was frozen before the first call, every item was sent twice, and three sets of recent articles serve as memorisation controls.",
+    "added": "2026-12-14"
   }
 ]
