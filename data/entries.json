@@ -4916,5 +4916,22 @@
     "repo": "om-ai-lab/VLX-Decide",
     "summary": "System One decision model for multimodal agents. Given text, JSON, images or video, an instruction and a candidate set, it returns a calibrated probability distribution over candidates in one forward pass. Covers routing, safety and progress verification, GUI clicking, object grounding and video interval selection. 2B and 27B weights released.",
     "added": "2026-12-13"
+  },
+  {
+    "id": "skill-verdict-bench",
+    "title": "skill-verdict-bench",
+    "authors": "snehalvartak",
+    "date": "2026-10-03",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/snehalvartak/skill-verdict-bench",
+      "project": "https://snehalvartak.github.io/skill-verdict-bench/"
+    },
+    "repo": "snehalvartak/skill-verdict-bench",
+    "summary": "Evaluation harness that sends agent SKILL.md text to a decision model (clef-flash via POST /v1/systemone) and compares OWASP AST10 checks with generic-question and regex baselines. On the structurally disjoint test set, combining five targeted answers by logistic regression improved AUROC by 0.128 over one generic question.",
+    "added": "2026-12-13"
   }
 ]
