@@ -4949,5 +4949,37 @@
     "repo": "shaman-narayanasamy/system-one-eval",
     "summary": "Code for a preprint benchmarking eight System One models, one hosted API and seven local open models, on yes/no questions over 13 datasets of regulated and sensitive text. Question wording was frozen before the first call, every item was sent twice, and three sets of recent articles serve as memorisation controls.",
     "added": "2026-12-14"
+  },
+  {
+    "id": "decision-models-as-safety-judges-for-llm-agents",
+    "title": "Decision Models as Safety Judges for LLM Agents: An Empirical Study",
+    "authors": "Yuchen Chen, Jiawei Shen, Yuan Xiao, Quanjun Zhang, et al.",
+    "org": "School of Computer Science and Engineering, Nanjing University of Science and Technology",
+    "date": "2026-12-12",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.19660"
+    },
+    "summary": "Evaluates 12 models (six decision models, three specialized guardrails, three general-purpose LLM judges) across five agent workflow checkpoints. Jev-1.14.0 and D3-Mini reach 84.22% and 84.96% average F1, over 16 points above specialized guardrails. Also covers latency, cost, adversarial robustness and configuration sensitivity.",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "celteeka-system-one-edtech",
+    "title": "celteeka/system-one-edtech",
+    "authors": "celteeka",
+    "date": "2026-12-01",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/celteeka/system-one-edtech"
+    },
+    "repo": "celteeka/system-one-edtech",
+    "summary": "Benchmark of Cloudflare's System One models (Clef for decisions, Clairic for extraction) against a generative baseline (GLM-5.3) and a strict-match baseline on EdTech chat turns. Dataset has 300 synthetic turns. Measures accuracy, calibration, latency, cost and acceptance for routing, grading and extraction.",
+    "added": "2026-12-14"
   }
 ]
