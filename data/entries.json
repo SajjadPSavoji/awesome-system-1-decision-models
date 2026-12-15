@@ -4981,5 +4981,73 @@
     "repo": "celteeka/system-one-edtech",
     "summary": "Benchmark of Cloudflare's System One models (Clef for decisions, Clairic for extraction) against a generative baseline (GLM-5.3) and a strict-match baseline on EdTech chat turns. Dataset has 300 synthetic turns. Measures accuracy, calibration, latency, cost and acceptance for routing, grading and extraction.",
     "added": "2026-12-14"
+  },
+  {
+    "id": "as1bench",
+    "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+    "authors": "Zifei Shan, Yao Zhou, Haolin Yan, Dahai Peng, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22634",
+      "project": "https://huggingface.co/datasets/tencent/AS1Bench"
+    },
+    "summary": "Benchmark of 15,696 text items across 8 domains and 80 tasks covering the agent lifecycle, each typed as categorical selection, binary judgment or ordinal scoring. Evaluates 18 decision models with aggregate accuracy of 44.3% to 76.2%; 17 of 18 score lower on agent-native items than on adapted items. Benchmark, predictions and scoring code are released.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "valen-decision-1-5",
+    "title": "Valen-Decision-1.5 Technical Report",
+    "authors": "Valen-Team",
+    "date": "2026-12-12",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.19976",
+      "code": "https://github.com/Valen-Team/Valen",
+      "project": "https://valen-team.github.io/",
+      "model": "https://huggingface.co/Valen-Team"
+    },
+    "repo": "Valen-Team/Valen",
+    "summary": "Open family of five System One multimodal decision models (0.8B to 27B) that return probabilities for predicates, choices and ordinal scores in one forward pass, with an anchor-free grounding head. The 27B model leads five 27B-class peers on eight of nine shared tracks, scoring 82.8 on Decision Index Vision and 74.6 on Text. Released under Apache 2.0.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "discvln",
+    "title": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
+    "authors": "Liang Su, Zining Wang, Xinhua Lai, Jungang Xu",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "embodied-driving",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22428"
+    },
+    "summary": "Discriminative multi-trajectory framework for continuous vision-and-language navigation, built on the 2.21B-parameter d3-nano decision model. It scores all 121 valid action chunks in a single forward pass and is trained with SFT, DAgger and CPPO. Reaches 55.8% success on R2R-CE and 52.6% on English RxR-CE unseen validation.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "instinx-ettinsetnet-48m",
+    "title": "INSTINX (EttinSetNet-48M)",
+    "authors": "maavu",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "distillation-adaptive",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/maavu/INSTINX",
+      "project": "https://huggingface.co/spaces/msvishnu/INSTINX",
+      "model": "https://huggingface.co/msvishnu/ettin-setnet-48m"
+    },
+    "repo": "maavu/INSTINX",
+    "summary": "48M-parameter System One decision model that scores up to 256 candidates in a single non-autoregressive forward pass over 7,999 tokens, supporting choice, yes/no and score primitives. Reports a public index of 13.37 on Decision Index 0.3 (37 benchmarks) and runs 4.6x to 7.6x faster than an unshared bidirectional cross-encoder.",
+    "added": "2026-12-15"
   }
 ]
