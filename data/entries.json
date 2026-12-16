@@ -5128,5 +5128,36 @@
     "repo": "josephokyere100/intent-validation-agent",
     "summary": "LangGraph agent that validates network intents as Accept, Reject or Clarify, using the Jeff decision model for probabilities over answers, with rule-based capacity, policy and 3GPP checks. On 628 test intents it reports 99.0% accuracy and 96 ms per intent, versus 70.2% and 9216 ms for a Qwen3-8B LLM agent.",
     "added": "2026-12-15"
+  },
+  {
+    "id": "parallel-decision-probes",
+    "title": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes",
+    "authors": "Rishi Ravikumar, Riza Batista-Navarro",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24258"
+    },
+    "summary": "Sequence labelling with decoder LLMs using independent probes that decide a label for each token in parallel on the KV cache. Reports labelling up to 63× faster and training up to 2.8× faster, matching or exceeding fine-tuned LLM baselines across four open-weight models and three benchmarks. Probe independence enables early exit and streaming.",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "jevagent",
+    "title": "JevAgent: Bringing Decision Models into Agent Systems",
+    "authors": "taoszhang",
+    "date": "2026-12-16",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/taoszhang/JevAgent"
+    },
+    "repo": "taoszhang/JevAgent",
+    "summary": "Agent policy that scores candidate actions in a single forward pass, then the harness executes the chosen action. A 27B policy selected an action in 0.69 s on an A800 at batch size one, a 4.52× speedup over the generative baseline on Crafter. Releases five checkpoints, an SFT decision dataset, and Crafter and AndroidControl evaluation.",
+    "added": "2026-12-16"
   }
 ]
