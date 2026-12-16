@@ -90,6 +90,12 @@
     "blurb": "System One decision models for radio-frequency perception and AI-native wireless networks."
   },
   {
+    "id": "medical-clinical",
+    "title": "Medical & Clinical",
+    "emoji": "🧪",
+    "blurb": "System One decision models for medical imaging, clinical text and surgical scenes."
+  },
+  {
     "id": "foundations",
     "title": "Foundations and Related Fields",
     "emoji": "📚",

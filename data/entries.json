@@ -5049,5 +5049,84 @@
     "repo": "maavu/INSTINX",
     "summary": "48M-parameter System One decision model that scores up to 256 candidates in a single non-autoregressive forward pass over 7,999 tokens, supporting choice, yes/no and score primitives. Reports a public index of 13.37 on Decision Index 0.3 (37 benchmarks) and runs 4.6x to 7.6x faster than an unshared bidirectional cross-encoder.",
     "added": "2026-12-15"
+  },
+  {
+    "id": "surgjev-system-one-surgical-vqa",
+    "title": "SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling",
+    "authors": "Shyam Nandan Rai, Francesco Di Salvo, Sebastian Doerrich, Marco Lents, et al.",
+    "org": "xAILab Bamberg, University of Bamberg",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "medical-clinical",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23356"
+    },
+    "summary": "Decision-native VLM for surgical VQA that scores candidate answers in a single forward pass and ensembles intermediate-layer decision heads with one learned weight each (5 or 7 added parameters). Across five benchmarks it beats seven fine-tuned VLMs by 4.91 to 7.06 points in mean balanced accuracy. SurgJev-Small is 1.8x faster than LLaVA-Surg.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "manta-medical-answers-natively",
+    "title": "MANTA: Medical Answers, Natively from Text And images",
+    "authors": "Max Van Puyvelde, Marija Pizurica, Ibrahim Gulluk, Wim Van Criekinge, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "medical-clinical",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23439"
+    },
+    "summary": "Multimodal decision models returning a calibrated probability per answer option in one forward pass, trained on 8.5 million decision requests. MANTA-27B and MANTA-4B answer 87.8% and 87.3% correctly versus 71.2% for the best general decision model; ECE 0.021 for the 27B. Integrated into ten agentic systems, it improved nine, cutting LLM usage by up to 82%.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "a2x-semantic-guard-agent-traffic",
+    "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+    "authors": "Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats, Onkar Thorat, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23324"
+    },
+    "summary": "Introduces A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations, and A2X-Semantic-Guard, guard models that evaluate each message in session context with independently editable policies. The best guards reach more than twice the micro F1 of a hosted general-purpose decision model, with over twentyfold fewer false alarms.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "prompt-optimization-for-decision-models",
+    "title": "Prompt Optimization for Decision Models",
+    "authors": "Benjamin Jacob Bodner",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "api-specs",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23206",
+      "code": "https://github.com/BjBodner/decision-model-prompt-optimizers"
+    },
+    "repo": "BjBodner/decision-model-prompt-optimizers",
+    "summary": "Adapts six prompt optimizers (MIPROv2, GEPA, TextGrad, Trace/OptoPrime, ReAPO, FAPO) to decision-model APIs that return a probability per option. On five intent and tool-selection datasets with 60 to 199 options, one sentence per option gains +3.5 points, and optimizers add +0.02 to +5.3 points over that, pooled over 5,035 held-out items.",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "intent-validation-agent",
+    "title": "josephokyere100/intent-validation-agent",
+    "authors": "josephokyere100",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "wireless-rf",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/josephokyere100/intent-validation-agent"
+    },
+    "repo": "josephokyere100/intent-validation-agent",
+    "summary": "LangGraph agent that validates network intents as Accept, Reject or Clarify, using the Jeff decision model for probabilities over answers, with rule-based capacity, policy and 3GPP checks. On 628 test intents it reports 99.0% accuracy and 96 ms per intent, versus 70.2% and 9216 ms for a Qwen3-8B LLM agent.",
+    "added": "2026-12-15"
   }
 ]
