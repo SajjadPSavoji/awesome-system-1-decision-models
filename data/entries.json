@@ -5159,5 +5159,37 @@
     "repo": "taoszhang/JevAgent",
     "summary": "Agent policy that scores candidate actions in a single forward pass, then the harness executes the chosen action. A 27B policy selected an action in 0.69 s on an A800 at batch size one, a 4.52× speedup over the generative baseline on Crafter. Releases five checkpoints, an SFT decision dataset, and Crafter and AndroidControl evaluation.",
     "added": "2026-12-16"
+  },
+  {
+    "id": "jev-vs-laya",
+    "title": "wjdjdakf17/jev-vs-laya",
+    "authors": "wjdjdakf17",
+    "date": "2026-09-20",
+    "venue": "GitHub",
+    "category": "reliability",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/wjdjdakf17/jev-vs-laya"
+    },
+    "repo": "wjdjdakf17/jev-vs-laya",
+    "summary": "Korean study notes and TypeScript code on Jev, TypeSafe AI's System One model: typed Choice/Score decisions, confidence-gated routing, and calibration tools (Brier, ECE, shuffled-context control). Reports a locally trained decision model at top-1 88% and ECE 0.056, and a Laya vs GPT-5 ticket comparison (26x faster).",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "agent-router-bench",
+    "title": "yds5004/agent-router-bench",
+    "authors": "yds5004",
+    "date": "2026-12-17",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/yds5004/agent-router-bench"
+    },
+    "repo": "yds5004/agent-router-bench",
+    "summary": "Benchmark of lightweight decision models as routers and guardrails in multi-agent systems, with vLLM serving recipes. Gemini Decision 2 scores 90.3% on routing to 1 of 10 agents or out of scope (300 examples), 70.7% on prompt injection and 92.0% on harmful requests, against a Naive Bayes baseline.",
+    "added": "2026-12-16"
   }
 ]
