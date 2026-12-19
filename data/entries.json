@@ -5191,5 +5191,24 @@
     "repo": "yds5004/agent-router-bench",
     "summary": "Benchmark of lightweight decision models as routers and guardrails in multi-agent systems, with vLLM serving recipes. Gemini Decision 2 scores 90.3% on routing to 1 of 10 agents or out of scope (300 examples), 70.7% on prompt injection and 92.0% on harmful requests, against a Naive Bayes baseline.",
     "added": "2026-12-16"
+  },
+  {
+    "id": "decide-benchmark",
+    "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+    "authors": "Harsh Pare, Naman Jain, Jayakrishna Sahit Patnala, Sachin Kumar Singh et al.",
+    "org": "Tazo Labs, Bolna",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "speech-audio",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.28106",
+      "code": "https://github.com/tazolabs/DECIDE",
+      "project": "https://benchmark.tazolabs.com"
+    },
+    "repo": "tazolabs/DECIDE",
+    "summary": "Benchmark for evaluating audio decision models in voice AI call settings. Built from 570 production AI-human call recordings, giving 4867 questions on 3 to 25 second clips. Tasks cover business intent, intent routing, tool selection, turn-taking and voice properties.",
+    "added": "2026-12-18"
   }
 ]
