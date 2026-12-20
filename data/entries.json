@@ -5210,5 +5210,22 @@
     "repo": "tazolabs/DECIDE",
     "summary": "Benchmark for evaluating audio decision models in voice AI call settings. Built from 570 production AI-human call recordings, giving 4867 questions on 3 to 25 second clips. Tasks cover business intent, intent routing, tool selection, turn-taking and voice properties.",
     "added": "2026-12-18"
+  },
+  {
+    "id": "agent-attention",
+    "title": "Terminal-Research/agent-attention",
+    "authors": "Terminal-Research",
+    "org": "Terminal-Research",
+    "date": "2026-12-18",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Terminal-Research/agent-attention"
+    },
+    "repo": "Terminal-Research/agent-attention",
+    "summary": "Python library that decides whether an agent in a multi-user conversation should reply, do work, do both or stay quiet. It sends three questions (addressed, action_required, reply_warranted) plus a role prompt in one Aion Decisions request per turn. Includes model comparisons, with LangGraph and Google ADK integrations.",
+    "added": "2026-12-19"
   }
 ]
