@@ -4331,10 +4331,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2612.04027"
+      "paper": "https://arxiv.org/abs/2612.04027",
+      "code": "https://github.com/idiap/optio-audio-jev"
     },
     "summary": "Optio adds an [OPT] token after each option and scores options by matching each token's state to the decision state, so one readout serves all decision types. Tested on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B after training on at most 13 options: 86-90% on 50-option ESC-50 vs 22-24% for the Jev head, and 73-81% with 219 options. Code, models and server released.",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "repo": "idiap/optio-audio-jev"
   },
   {
     "id": "system-one-models-serving",
@@ -4733,10 +4735,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2612.16507"
+      "paper": "https://arxiv.org/abs/2612.16507",
+      "code": "https://github.com/Tauhmax/Sibling-Attack"
     },
     "summary": "Sibling attack crafts image perturbations on a public model adapted from the same checkpoint as a private typed decision model. On six held-out targets it flips 55.9% of correct decisions, versus 15.4% for the shared ancestor and 62.5% white-box. Model-bank fusion raises attack success rate, e.g. 20.1% to 48.7% on FinMME. Adversarial training mitigates mainly in-domain.",
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "repo": "Tauhmax/Sibling-Attack"
   },
   {
     "id": "mp-lint",
