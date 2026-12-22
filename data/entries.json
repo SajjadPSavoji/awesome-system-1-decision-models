@@ -5298,5 +5298,20 @@
     "repo": "southleft/component-charades",
     "summary": "Taboo-style game for design systems refereed by Jev, a System One model. As the player types, the model re-ranks 135 components with probabilities in one request per pause. It buzzes in at 0.85 confidence. A second mode maps job descriptions to components. Includes a write-up of the model's limits.",
     "added": "2026-12-21"
+  },
+  {
+    "id": "pact-watermarking-jev-like-decision-models",
+    "title": "PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions",
+    "authors": "Xin Guo, Huajie Chen, Qianyu Chen, Shang Wang et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "security-provenance",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34308"
+    },
+    "summary": "Proposes PACT, a watermarking framework for System One decision models such as Jev. Secret pseudo-word markers tag statements, and a secret key sets whether each marker affirms or negates. Ownership is verified from a suspicious application's actions with a randomization test. Training uses Reinforcement Learning for Calibrated Decisions.",
+    "added": "2026-12-22"
   }
 ]

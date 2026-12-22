@@ -16,6 +16,10 @@
       {
         "id": "explainability",
         "title": "Explainability & Evidence"
+      },
+      {
+        "id": "security-provenance",
+        "title": "Security & Provenance"
       }
     ]
   },
