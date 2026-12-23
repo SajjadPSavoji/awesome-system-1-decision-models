@@ -5313,5 +5313,53 @@
     },
     "summary": "Proposes PACT, a watermarking framework for System One decision models such as Jev. Secret pseudo-word markers tag statements, and a secret key sets whether each marker affirms or negates. Ownership is verified from a suspicious application's actions with a randomization test. Training uses Reinforcement Learning for Calibrated Decisions.",
     "added": "2026-12-22"
+  },
+  {
+    "id": "when-do-system-one-models-pay-off",
+    "title": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
+    "authors": "BHVSP Subrahmanyam, Neeraj Choudhary, C Krishna Mohan",
+    "org": "Mahindra University",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "distillation-adaptive",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37559"
+    },
+    "summary": "Studies typed decision models on 13 code-mixed classification datasets in 8 language pairs. Proposes Translate and Refit, which keeps the model frozen. With 8 labels per class, Kev-9B with it beats tuned XLM-R and SetFit by 13.9 and 11.6 macro-F1 points. With 32 labels it is non-inferior to both encoders.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "personal-private-home-agent",
+    "title": "aniruddhapdeshpande99/personal-private-home-agent",
+    "authors": "aniruddhapdeshpande99",
+    "date": "2026-12-20",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/aniruddhapdeshpande99/personal-private-home-agent"
+    },
+    "repo": "aniruddhapdeshpande99/personal-private-home-agent",
+    "summary": "Home-control agent where a fine-tuned, calibrated System 1 model (laya-multilingual) routes English, Hindi and Hinglish requests to allow-listed tools without an LLM in the decision path. On a 30-request held-out exam, accuracy went from 0.667 to 0.900 and ECE from 0.282 to 0.094 after fine-tuning.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "aipr",
+    "title": "jmorenobl/aipr",
+    "authors": "jmorenobl",
+    "date": "2026-12-22",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jmorenobl/aipr"
+    },
+    "repo": "jmorenobl/aipr",
+    "summary": "Runner for Agent Instruction Protocol procedures: scripts handle hard rules, a decision model handles judgment calls, and an agent is called only where text is needed. On 30 expense claims against a 17-rule policy, each run 5 times with Claude Haiku, 0/45 clean claims were escalated versus 5/45 for a prose SOP.",
+    "added": "2026-12-23"
   }
 ]
