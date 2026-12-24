@@ -5361,5 +5361,134 @@
     "repo": "jmorenobl/aipr",
     "summary": "Runner for Agent Instruction Protocol procedures: scripts handle hard rules, a decision model handles judgment calls, and an agent is called only where text is needed. On 30 expense claims against a 17-rule policy, each run 5 times with Claude Haiku, 0/45 clean claims were escalated versus 5/45 for a prose SOP.",
     "added": "2026-12-23"
+  },
+  {
+    "id": "s1bylsense",
+    "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+    "authors": "Yifei Xu, Rakshanda Agarwal, Leonardo de Oliveira Nunes, Emre Kıcıman, et al.",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39510"
+    },
+    "summary": "Frames verifier grounding as a compute-investment problem. A single-pass System 1 decision model decides where to spend System 2 sandbox exploration and verifier revision, with adversarial probing. On all six enterprise domains of AutomationBench it outperforms ground-truth-free baselines in discriminativeness and guidance quality.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "interrogate-then-read",
+    "title": "Interrogate, Then Read: Selective Observation Access for LLM Agents",
+    "authors": "BHVSP Subrahmanyam, Saiankit Shankar, Neeraj Choudhary",
+    "org": "Mahindra University",
+    "date": "2026-12-23",
+    "venue": "Findings of AAMAS 2027",
+    "category": "hybrid-fast-slow",
+    "kind": "paper",
+    "evidence": "peer",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38798"
+    },
+    "summary": "The agent asks typed questions about a tool output. An open-weight System 1 decision model returns answer probabilities and a trained controller decides whether to read the full text. Compared with full reading, fixed thresholds and summaries on task completion, input tokens and latency across web shopping, clinical records and a science simulator.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "judge-before-you-reuse",
+    "title": "Judge Before You Reuse: Experience Management with Decision Models for LLM Agents",
+    "authors": "Haoting Zhang, Te Xu, Heng-Yu Lee, Jun Xiao, et al.",
+    "org": "Amazon; University of Illinois Urbana-Champaign; The Chinese University of Hong Kong",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38590"
+    },
+    "summary": "Experience Management Agent: a generative LLM writes cited advice for a task while a decision model answers predefined relevance and support questions with answer probabilities. Evaluated on SkillFlow and AppWorld. It helped most when prior attempts were closely related, and its advice kept improving as history grew where similarity retrieval did not.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "nace-ai-cookbook",
+    "title": "nace-ai/cookbook",
+    "authors": "Nace.AI",
+    "org": "Nace.AI",
+    "date": "2026-12-21",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nace-ai/cookbook"
+    },
+    "repo": "nace-ai/cookbook",
+    "summary": "Index of Nace projects: Drex decision models that return calibrated probabilities for typed yes/no, choice and rating questions without generating text, a POST /v1/systemone runtime, llama.cpp and Ollama forks, Kapitsa inference on Apple Silicon, the Drexcules harness, and extensions for coding agents, frameworks and SQL.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "drexcules",
+    "title": "nace-ai/Drexcules",
+    "authors": "Nace.AI",
+    "org": "Nace.AI",
+    "date": "2026-11-13",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nace-ai/Drexcules"
+    },
+    "repo": "nace-ai/Drexcules",
+    "summary": "Dual-process coding agent harness. System 1, a Drex decision model, finds and opens files, chooses checks, monitors commands and decides when to stop; System 2, the user's LLM, is called for edits, custom commands or answers. README states Drex Max v2 ranks #5 of 41 models on the Artificial Analysis Decision Index.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "decision-browser",
+    "title": "alexandrelam/decision-browser",
+    "authors": "alexandrelam",
+    "date": "2026-12-21",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/alexandrelam/decision-browser"
+    },
+    "repo": "alexandrelam/decision-browser",
+    "summary": "Browser automation CLI where a decision model picks the next action from a compact page snapshot; actions are validated and sent in batches to agent-browser. README reports 3.98 s median and 10/10 verified runs on a GitHub benchmark, and four answers in 8.0 s on a multi-page task. Includes recovery and frontend benchmarks.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "skill-oracle",
+    "title": "nubaz/skill-oracle",
+    "authors": "nubaz",
+    "date": "2026-12-18",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/nubaz/skill-oracle"
+    },
+    "repo": "nubaz/skill-oracle",
+    "summary": "Skill router for coding agents: a small decision model ranks skills, then re-scores the top three against each SKILL.md. On 32 real tasks with 114 skills, the right skill ranked first for Clef in 27 of 32 (1.73 s median), Jev 26 of 32 (0.53 s) and Gemini Decision 2 24 of 28 (0.74 s).",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "hr-email-agent",
+    "title": "vvweeks/hr-email-agent",
+    "authors": "vvweeks",
+    "date": "2026-12-21",
+    "venue": "GitHub",
+    "category": "hybrid-fast-slow",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/vvweeks/hr-email-agent"
+    },
+    "repo": "vvweeks/hr-email-agent",
+    "summary": "HR email agent built as LLM, decision model, keyword baseline and four hybrids. On 100 held-out emails the decision model chose the correct action 83% of the time versus 85% for the LLM and 73% for keywords, at $0.0002 versus $0.025 per email and 0.2 s versus 7.7 s median. It passed 20/20 attack emails.",
+    "added": "2026-12-24"
   }
 ]
