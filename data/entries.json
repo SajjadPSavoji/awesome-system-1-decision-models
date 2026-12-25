@@ -5509,5 +5509,54 @@
     "repo": "EnvLoop/Pev",
     "summary": "LoRA adapter on Qwen3.8-27B that answers personal-agent decisions as typed questions in one forward pass with calibrated probabilities. It was evaluated on the pre-registered Pev-Bench. On a public test set of 720 new users it reaches 0.915 family-macro accuracy, against 0.873 for gpt-6-astra and 0.762 for the base model. Automation coverage is 0.94 at a 5% error budget.",
     "added": "2026-12-24"
+  },
+  {
+    "id": "auditing-llm-as-a-judge-biases-in-decision-models",
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "authors": "Wanqiong Deng, Zixiang Xu, Yue Zhao",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "reliability",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41429"
+    },
+    "summary": "Audits 20 decision models for seven biases, comparing 19 open-weight models with their backbones, by reading option probabilities before and after one detail changes. Tests and judgments are released as DECIBEL. On financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "asguardjs-asguard",
+    "title": "asguardjs/asguard",
+    "authors": "asguardjs",
+    "org": "asguardjs",
+    "date": "2026-12-25",
+    "venue": "GitHub",
+    "category": "security-provenance",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/asguardjs/asguard"
+    },
+    "repo": "asguardjs/asguard",
+    "summary": "TypeScript library of purpose-scoping guardrails for LLM agents. An embedding fast path scores each user turn, ambiguous turns go to a calibrated yes/no decision judge, and out-of-scope requests get a deterministic redirect. Injectable encoders, decision models and stores; fail-open, shadow mode by default.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "advanced-digital-marketing-ltda-rewardguard",
+    "title": "Advanced-Digital-Marketing-LTDA/RewardGuard",
+    "authors": "Advanced-Digital-Marketing-LTDA",
+    "org": "Advanced-Digital-Marketing-LTDA",
+    "date": "2026-12-24",
+    "venue": "GitHub",
+    "category": "judge",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Advanced-Digital-Marketing-LTDA/RewardGuard"
+    },
+    "repo": "Advanced-Digital-Marketing-LTDA/RewardGuard",
+    "summary": "Pre-commit and pre-merge check for reward hacking by AI coding agents in Jest, Vitest and Playwright projects. Static checks plus Jev as a yes/no judge over diff chunks; findings at probability 0.60 or higher are reported. Live-provider precision is stated as unverified.",
+    "added": "2026-12-25"
   }
 ]
