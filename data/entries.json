@@ -5490,5 +5490,24 @@
     "repo": "vvweeks/hr-email-agent",
     "summary": "HR email agent built as LLM, decision model, keyword baseline and four hybrids. On 100 held-out emails the decision model chose the correct action 83% of the time versus 85% for the LLM and 73% for keywords, at $0.0002 versus $0.025 per email and 0.2 s versus 7.7 s median. It passed 20/20 attack emails.",
     "added": "2026-12-24"
+  },
+  {
+    "id": "envloop-pev",
+    "title": "Pev: a calibrated fast-decision model for personal agents",
+    "authors": "EnvLoop",
+    "org": "EnvLoop",
+    "date": "2026-10-02",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/EnvLoop/Pev",
+      "project": "https://envloop.ai/research/pev",
+      "model": "https://huggingface.co/EnvLoop/Pev-27B-LoRA"
+    },
+    "repo": "EnvLoop/Pev",
+    "summary": "LoRA adapter on Qwen3.8-27B that answers personal-agent decisions as typed questions in one forward pass with calibrated probabilities. It was evaluated on the pre-registered Pev-Bench. On a public test set of 720 new users it reaches 0.915 family-macro accuracy, against 0.873 for gpt-6-astra and 0.762 for the base model. Automation coverage is 0.94 at a 5% error budget.",
+    "added": "2026-12-24"
   }
 ]
