@@ -5558,5 +5558,22 @@
     "repo": "Advanced-Digital-Marketing-LTDA/RewardGuard",
     "summary": "Pre-commit and pre-merge check for reward hacking by AI coding agents in Jest, Vitest and Playwright projects. Static checks plus Jev as a yes/no judge over diff chunks; findings at probability 0.60 or higher are reported. Live-provider precision is stated as unverified.",
     "added": "2026-12-25"
+  },
+  {
+    "id": "deca-bench",
+    "title": "DECA Bench: Decision Evals for Conversational Agents",
+    "authors": "Bluejay Labs",
+    "org": "Bluejay Labs",
+    "date": "2026-12-24",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/bluejay-ai-dev/deca-bench"
+    },
+    "repo": "bluejay-ai-dev/deca-bench",
+    "summary": "Benchmark and harness for decision models that read a customer-service call moment once and return a probability for each answer without writing text. Covers routing, policy, next action, triage and call ending. Ships 9 sample questions (6 text, 3 audio) and 26 model setups. The 300 text and 90 audio leaderboard questions are held out.",
+    "added": "2026-12-26"
   }
 ]
