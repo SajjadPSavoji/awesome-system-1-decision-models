@@ -5575,5 +5575,22 @@
     "repo": "bluejay-ai-dev/deca-bench",
     "summary": "Benchmark and harness for decision models that read a customer-service call moment once and return a probability for each answer without writing text. Covers routing, policy, next action, triage and call ending. Ships 9 sample questions (6 text, 3 audio) and 26 model setups. The 300 text and 90 audio leaderboard questions are held out.",
     "added": "2026-12-26"
+  },
+  {
+    "id": "instinctbench",
+    "title": "InstinctBench",
+    "authors": "naturalintell",
+    "date": "2026-12-27",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/naturalintell/instinctbench",
+      "project": "https://natural.inc/instinctbench/"
+    },
+    "repo": "naturalintell/instinctbench",
+    "summary": "Open benchmark of System One models for finance with 1.4 million decisions of 92 kinds drawn from filings, rules, markets and courts. Labels come from publisher-filled fields, arithmetic, code-inserted errors or later records. Includes a leaderboard and a fast-against-slow comparison. Experts have not reviewed the real-error items.",
+    "added": "2026-12-27"
   }
 ]
