@@ -5592,5 +5592,66 @@
     "repo": "naturalintell/instinctbench",
     "summary": "Open benchmark of System One models for finance with 1.4 million decisions of 92 kinds drawn from filings, rules, markets and courts. Labels come from publisher-filled fields, arithmetic, code-inserted errors or later records. Includes a leaderboard and a fast-against-slow comparison. Experts have not reviewed the real-error items.",
     "added": "2026-12-27"
+  },
+  {
+    "id": "second-look-system-one-reranking-benchmarks",
+    "title": "A Second Look at System One: What Reranking Benchmarks Miss",
+    "authors": "Michael Iannelli, Alan Ai",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "reliability",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45640"
+    },
+    "summary": "Reproduces a matched comparison at 8B in which a dedicated reranker beat the decision model Kev on all ten collections. Kev returned about 1.7 times as many unjudged top-ten passages as the reranker. A two-LLM panel closed 51-58% of the gap, and a placebo closed 76-82%. Asking for 'needed' evidence raised MuSiQue complete-chain recall from 58.7% to 73.2%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "gg-agents-real-time-generalist-gaming",
+    "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
+    "authors": "Benedikt Schink, Matin Urdu, Arian Urdu, Wayne Chi, et al.",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43281",
+      "project": "https://generalistgaming.org/"
+    },
+    "summary": "Introduces GG Agents, a real-time continual learning benchmark of 100 games across more than 10 genres, drawn from a private pool of over 10,000 games. It evaluates VLMs, decision models and gaming VLAs. State-of-the-art vision-language agents outperform decision models and gaming VLAs overall. An easier version is on Kaggle.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "decision-models-web-crawling-low-resource",
+    "title": "Decision Models in Web Crawling: A Case Study on Low-Resource Languages",
+    "authors": "Michael Dinzinger, Kanishka Ghosh Dastidar, Michael Granitzer",
+    "org": "University of Passau",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43458"
+    },
+    "summary": "Uses decision models as link scorers for focused crawling on GlotCrawl-60, new snapshots of sites in 60 languages. On 40 test languages, Jev finds 1.38 times as many target-language pages as a BFS crawler. Perplexity Decider finds 1.34 times, and a small zero-shot learning scorer finds 1.33 times. A live crawl of five languages is also run.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "benchmarking-hosted-local-system-one-regulated-text",
+    "title": "Benchmarking hosted and local System One models on regulated and sensitive text",
+    "date": "2026-12",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22646"
+    },
+    "summary": "Compares eight System One models on identical items with frozen questions: the hosted Jev and seven open models. The question is whether an open model run locally can replace Jev on regulated and sensitive text with equivalent accuracy and performance.",
+    "added": "2026-12-29"
   }
 ]
