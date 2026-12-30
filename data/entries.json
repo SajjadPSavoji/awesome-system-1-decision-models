@@ -5653,5 +5653,58 @@
     },
     "summary": "Compares eight System One models on identical items with frozen questions: the hosted Jev and seven open models. The question is whether an open model run locally can replace Jev on regulated and sensitive text with equivalent accuracy and performance.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "spof-bench",
+    "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+    "authors": "Zidan Zhu",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "capability-spectrum",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46406",
+      "code": "https://github.com/UAIRI/SPOF-Bench",
+      "project": "https://spof-bench.uairi.org"
+    },
+    "repo": "UAIRI/SPOF-Bench",
+    "summary": "Open deterministic underwriting benchmark over hidden two- and three-hop vendor graphs, using keyed SHA-256 state forking and 14 anti-shortcut checks. Evaluates 10 tool-calling LLMs, 11 System-1 decision models and a Bayesian filter under identical probe budgets across 64 paired worlds. Perplexity Decider V1.2 matches mid-tier LLM wealth at USD 0.37 total API billing.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "human-readable-values-decision-model-hallucination",
+    "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
+    "authors": "Kofoworola David-Okesola",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46346",
+      "code": "https://github.com/kofoworola/jev-format-study"
+    },
+    "repo": "kofoworola/jev-format-study",
+    "summary": "Factorial study of six binary tool-result format properties (64 formats) for decision-model detection of hallucinated agent replies, on 1,300 held-out cases from 25 actions across 10 applications. Human-readable dates, times and amounts raise accuracy from 84.0% to 97.4%; the best format reaches 97.5% against 98.5% for an LLM judge at about one ninetieth of the cost.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "ghariza",
+    "title": "M0-AR/ghariza",
+    "authors": "M0-AR",
+    "date": "2026-12-26",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/M0-AR/ghariza",
+      "project": "https://m0-ar.github.io/ghariza/",
+      "model": "https://github.com/M0-AR/ghariza/releases/tag/v6"
+    },
+    "repo": "M0-AR/ghariza",
+    "summary": "Open 1.7B decision model for agents that picks a tool or none, finds skills, blocks prompt injection and routes turns in about 50 ms. Compared with OAra-Instinct-1.7B on 13 public benchmark suites with the same harness: 19 clear wins, 4 clear losses; tool choice 93.2% vs 77.0%, attack blocking 98.8% vs 70.5%.",
+    "added": "2026-12-30"
   }
 ]
