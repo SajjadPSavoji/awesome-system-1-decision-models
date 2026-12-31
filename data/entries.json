@@ -5723,5 +5723,40 @@
     "repo": "strands-agents/strands-decider",
     "summary": "Decision model (System One model) for agentic workflows. It picks between options or rates on a scale, and gives a calibrated confidence with each decision. The README reports that on short classification tasks it has not seen, answers at confidence 0.9 or above are right about 95% of the time. It ships as a CLI and server.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "restorejev",
+    "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+    "authors": "Song Fei, Tian Ye, Sicheng Yang, Wenxue Li, et al.",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "actor",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49100",
+      "project": "https://w2genai-lab.github.io/RestoreJev/",
+      "code": "https://github.com/W2GenAI-Lab/RestoreJev"
+    },
+    "summary": "Reformulates agentic image restoration as sequential decision making. Predicts a probability distribution over 23 tools plus a stop option in one forward pass, trained on goal-conditioned targets from offline trajectories. Reports lowest LPIPS in balanced mode across three MiO100 degradation groups and about 60x speedup over 4KAgent, 15x over AgenticIR.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "dcrm",
+    "title": "QuantumHW/DCRM",
+    "authors": "QuantumHW",
+    "date": "2026-12-31",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/QuantumHW/DCRM",
+      "paper": "https://arxiv.org/abs/2611.00774",
+      "model": "https://huggingface.co/CullenYap/DCRM-8B"
+    },
+    "repo": "QuantumHW/DCRM",
+    "summary": "Official implementation of DCRM, a calibrated decision model for scientific agents. Takes a research state, a decision question and options, scores all options in one forward pass and returns a probability per option. Includes LoRA adapters on Qwen3 bases (0.6B to 8B), calibration code and an RD-Bench evaluation script.",
+    "added": "2026-12-31"
   }
 ]
