@@ -5706,5 +5706,22 @@
     "repo": "M0-AR/ghariza",
     "summary": "Open 1.7B decision model for agents that picks a tool or none, finds skills, blocks prompt injection and routes turns in about 50 ms. Compared with OAra-Instinct-1.7B on 13 public benchmark suites with the same harness: 19 clear wins, 4 clear losses; tool choice 93.2% vs 77.0%, attack blocking 98.8% vs 70.5%.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "strands-decider-2",
+    "title": "strands-agents/strands-decider",
+    "authors": "Strands Agents",
+    "org": "strands-agents",
+    "date": "2026-09-29",
+    "venue": "GitHub",
+    "category": "actor",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/strands-agents/strands-decider"
+    },
+    "repo": "strands-agents/strands-decider",
+    "summary": "Decision model (System One model) for agentic workflows. It picks between options or rates on a scale, and gives a calibrated confidence with each decision. The README reports that on short classification tasks it has not seen, answers at confidence 0.9 or above are right about 95% of the time. It ships as a CLI and server.",
+    "added": "2026-12-30"
   }
 ]
