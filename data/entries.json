@@ -5821,5 +5821,21 @@
     "repo": "Mentioum/decision-mcp",
     "summary": "MCP and REST server placed in front of a locally hosted decision model, such as Clef 2 on llama.cpp. Agents ask typed questions (noul yes/no, choice, score) and get calibrated probabilities in one pass. Rubrics are saved as versioned JSON and can be exposed as MCP tools.",
     "added": "2027-01-01"
+  },
+  {
+    "id": "thx-03-lite",
+    "title": "THX-03 Lite",
+    "authors": "HAL-X AI",
+    "org": "HAL-X AI",
+    "date": "2027-01-05",
+    "venue": "Hugging Face",
+    "category": "explainability",
+    "kind": "model",
+    "evidence": "code",
+    "links": {
+      "model": "https://huggingface.co/HAL-X-AI/THX-03-Lite"
+    },
+    "summary": "Open-weight 2B decision model for text, JSON, images and PDFs that answers choice, yes/no, score and box questions with probabilities. For a chosen question it also returns the sentences the answer rests on, or reports that the text gives no evidence, and it can return exact text values with their offsets. Released under Apache 2.0 with a local /v1/systemone server.",
+    "added": "2027-01-05"
   }
 ]

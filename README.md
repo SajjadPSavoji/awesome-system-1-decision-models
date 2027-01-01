@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-363-blue)
+![Entries](https://img.shields.io/badge/entries-364-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2027-01-05** · [THX-03 Lite](https://huggingface.co/HAL-X-AI/THX-03-Lite) (Explainability & Evidence)
 - **2027-01-01** · [SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness](https://arxiv.org/abs/2612.49854) (Judge / Verifier)
 - **2027-01-01** · [Mentioum/decision-mcp](https://github.com/Mentioum/decision-mcp) (APIs & Specifications)
 - **2027-01-01** · [SoundBlaster/SwiftDecision](https://github.com/SoundBlaster/SwiftDecision) (APIs & Specifications)
@@ -27,13 +28,13 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-30** · [M0-AR/ghariza](https://github.com/M0-AR/ghariza) (Actor)
 - **2026-12-30** · [strands-agents/strands-decider](https://github.com/strands-agents/strands-decider) (Actor)
 - **2026-12-29** · [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) (Calibration & Reliability)
-- **2026-12-29** · [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281) (Capability Spectrum)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (99)
+- [🧠 Models & Methods](#-models--methods) (100)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
+  - [Explainability & Evidence](#explainability--evidence) (1)
   - [Security & Provenance](#security--provenance) (2)
 - [🤖 Roles in Agents](#-roles-in-agents) (130)
   - [Actor](#actor) (64)
@@ -561,6 +562,18 @@ Models that make structured, probabilistic choices among query-specified options
   PromtEngineer · *GitHub* · 2026-09-24 · `💻 code / results`  
   [[Code](https://github.com/PromtEngineer/jev-harness)] ![GitHub stars](https://img.shields.io/github/stars/PromtEngineer/jev-harness?style=social)  
   Pi agent harness using TypeSafe Jev for four decisions: model-tier router, runbook context picker, tool-call gate (allow, checkpoint, ask, block) and report verifier. Tested on a Postgres store with a Neon branch per run. Includes the benchmark, a dashboard and results.
+
+</details>
+
+<a id="explainability--evidence"></a>
+
+<details>
+<summary><b>Explainability & Evidence (1)</b></summary>
+
+- **[THX-03 Lite](https://huggingface.co/HAL-X-AI/THX-03-Lite)**  
+  HAL-X AI · *Hugging Face* · 2027-01-05 · `💻 code / results`  
+  [[Model](https://huggingface.co/HAL-X-AI/THX-03-Lite)]  
+  Open-weight 2B decision model for text, JSON, images and PDFs that answers choice, yes/no, score and box questions with probabilities. For a chosen question it also returns the sentences the answer rests on, or reports that the text gives no evidence, and it can return exact text values with their offsets. Released under Apache 2.0 with a local /v1/systemone server.
 
 </details>
 
