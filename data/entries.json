@@ -5758,5 +5758,68 @@
     "repo": "QuantumHW/DCRM",
     "summary": "Official implementation of DCRM, a calibrated decision model for scientific agents. Takes a research state, a decision question and options, scores all options in one forward pass and returns a probability per option. Includes LoRA adapters on Qwen3 bases (0.6B to 8B), calibration code and an RD-Bench evaluation script.",
     "added": "2026-12-31"
+  },
+  {
+    "id": "singguard-rsi",
+    "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+    "authors": "Sibo Yi, Yuxiao Xiang, Huili Wang, Jianan Ma, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "judge",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49854"
+    },
+    "summary": "A 4B policy-adaptive decision model plus a co-evolving harness that selects safety policies and checks agent trajectories against each in parallel. Reports 79.58% macro Unsafe F1 across seven agent safety benchmarks, 86.60% across five content safety benchmarks, 181.96 ms P50 latency per policy, and 97.18% on DPA-Bench.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "swiftdecision",
+    "title": "SoundBlaster/SwiftDecision",
+    "authors": "SoundBlaster",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/SoundBlaster/SwiftDecision"
+    },
+    "repo": "SoundBlaster/SwiftDecision",
+    "summary": "Swift library that turns System One model probabilities into typed decisions: choice, yes/no (noul) and rubric score. Supports acceptance thresholds, abstention or fallback, and replaceable backends (Jev, local Laya via MLX, custom). Adds request and output validation, timeouts, and content-free traces and metrics.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "fact-checking-system-one",
+    "title": "Thinking Fast About Claims: System One Models versus Small LLMs for Zero-Shot Fact-Checking Verdicts",
+    "authors": "lucasfrag",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "capability-spectrum",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/lucasfrag/fact-checking-system-one"
+    },
+    "repo": "lucasfrag/fact-checking-system-one",
+    "summary": "Code to reproduce a zero-shot fact-checking verdict comparison on AVeriTeC, FEVER, LIAR-PLUS, SciFact and Climate-FEVER. Compares System One models (Jev, Laya, Lev, Clef, Open-Jev) answering in one forward pass against open LLMs of 4–8B parameters and OpenAI models, using dataset-released evidence and labels.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "decision-mcp",
+    "title": "Mentioum/decision-mcp",
+    "authors": "Mentioum",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "api-specs",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Mentioum/decision-mcp"
+    },
+    "repo": "Mentioum/decision-mcp",
+    "summary": "MCP and REST server placed in front of a locally hosted decision model, such as Clef 2 on llama.cpp. Agents ask typed questions (noul yes/no, choice, score) and get calibrated probabilities in one pass. Rubrics are saved as versioned JSON and can be exposed as MCP tools.",
+    "added": "2027-01-01"
   }
 ]
